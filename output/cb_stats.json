@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:52:00",
+ "generated_at": "2026-12-16T12:46:51",
  "trade_date": "2026-12-15",
  "base_dates": {
   "daily": "2026-12-14",
@@ -39,9 +39,9 @@
      "chg_qtd": -4.67,
      "chg_ytd": 110.6,
      "value_d": 4506482630,
-     "inst_net_d": 141100960,
-     "fore_net_d": -140760620,
-     "trust_net_d": -140760620
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8222",
@@ -64,9 +64,9 @@
     "up_ratio": 100.0,
     "trading_value": 5451427822,
     "trading_volume": 21104949,
-    "inst_net_value": 96049478,
-    "foreign_net_value": -191833369,
-    "trust_net_value": -140760620
+    "inst_net_value": -45051482,
+    "foreign_net_value": -51072749,
+    "trust_net_value": 0
    },
    "wtd": {
     "avg_change_pct": 3.71,
@@ -74,9 +74,9 @@
     "up_ratio": 100.0,
     "trading_value": 9117645271,
     "trading_volume": 34073185,
-    "inst_net_value": -43364223,
-    "foreign_net_value": -355661607,
-    "trust_net_value": -258153610
+    "inst_net_value": -91365033,
+    "foreign_net_value": -97507997,
+    "trust_net_value": 0
    },
    "mtd": {
     "avg_change_pct": 5.17,
@@ -84,9 +84,9 @@
     "up_ratio": 66.7,
     "trading_value": 61898364327,
     "trading_volume": 137546842,
-    "inst_net_value": 2033070087,
-    "foreign_net_value": 541733101,
-    "trust_net_value": 673895730
+    "inst_net_value": 1985069277,
+    "foreign_net_value": 799886711,
+    "trust_net_value": 932049340
    },
    "qtd": {
     "avg_change_pct": -12.27,
@@ -277,9 +277,9 @@
      "chg_qtd": -36.59,
      "chg_ytd": 31.9,
      "value_d": 129122851,
-     "inst_net_d": 16412793,
-     "fore_net_d": 17830894,
-     "trust_net_d": 17830894
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -288,9 +288,9 @@
     "up_ratio": 0.0,
     "trading_value": 129122851,
     "trading_volume": 1815250,
-    "inst_net_value": 16412793,
-    "foreign_net_value": 17830894,
-    "trust_net_value": 17830894
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "wtd": {
     "avg_change_pct": -4.59,
@@ -298,9 +298,9 @@
     "up_ratio": 0.0,
     "trading_value": 243696291,
     "trading_volume": 3372337,
-    "inst_net_value": 22650442,
-    "foreign_net_value": 24320659,
-    "trust_net_value": 24320659
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "mtd": {
     "avg_change_pct": -16.82,
@@ -308,9 +308,9 @@
     "up_ratio": 0.0,
     "trading_value": 3277837494,
     "trading_volume": 37189934,
-    "inst_net_value": -79071021,
-    "foreign_net_value": -57659102,
-    "trust_net_value": -57659102
+    "inst_net_value": -101721463,
+    "foreign_net_value": -81979761,
+    "trust_net_value": -81979761
    },
    "qtd": {
     "avg_change_pct": -36.59,
@@ -375,9 +375,9 @@
      "chg_qtd": -48.7,
      "chg_ytd": 84.62,
      "value_d": 1386200921,
-     "inst_net_d": 94500672,
-     "fore_net_d": 122922240,
-     "trust_net_d": 122922240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6207",
@@ -389,9 +389,9 @@
      "chg_qtd": -55.36,
      "chg_ytd": 41.45,
      "value_d": 67024987,
-     "inst_net_d": 3854471,
-     "fore_net_d": 4152244,
-     "trust_net_d": 4152244
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8027",
@@ -403,9 +403,9 @@
      "chg_qtd": -54.5,
      "chg_ytd": -7.76,
      "value_d": 88543181,
-     "inst_net_d": -2126050,
-     "fore_net_d": -2140089,
-     "trust_net_d": -2140089
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6664",
@@ -417,9 +417,9 @@
      "chg_qtd": -37.37,
      "chg_ytd": -21.24,
      "value_d": 33811776,
-     "inst_net_d": 4684802,
-     "fore_net_d": 4857658,
-     "trust_net_d": 4857658
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3583",
@@ -459,9 +459,9 @@
      "chg_qtd": -53.66,
      "chg_ytd": -25.0,
      "value_d": 422531650,
-     "inst_net_d": 24448320,
-     "fore_net_d": 59169240,
-     "trust_net_d": 59169240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3037",
@@ -484,9 +484,9 @@
     "up_ratio": 20.0,
     "trading_value": 21049087641,
     "trading_volume": 52119211,
-    "inst_net_value": 841559095,
-    "foreign_net_value": 1493091183,
-    "trust_net_value": -371784307
+    "inst_net_value": 716196880,
+    "foreign_net_value": 1304129890,
+    "trust_net_value": -560745600
    },
    "wtd": {
     "avg_change_pct": -4.53,
@@ -494,9 +494,9 @@
     "up_ratio": 10.0,
     "trading_value": 44631094440,
     "trading_volume": 98741520,
-    "inst_net_value": 3019167582,
-    "foreign_net_value": 4889361626,
-    "trust_net_value": -1258757057
+    "inst_net_value": 2999282880,
+    "foreign_net_value": 4556123583,
+    "trust_net_value": -1591995100
    },
    "mtd": {
     "avg_change_pct": -14.29,
@@ -504,9 +504,9 @@
     "up_ratio": 10.0,
     "trading_value": 315254590352,
     "trading_volume": 532140120,
-    "inst_net_value": -2620574129,
-    "foreign_net_value": 3654280807,
-    "trust_net_value": -6472418501
+    "inst_net_value": -2640458830,
+    "foreign_net_value": 3321042763,
+    "trust_net_value": -6805656545
    },
    "qtd": {
     "avg_change_pct": -46.23,
@@ -557,9 +557,9 @@
      "chg_qtd": -43.05,
      "chg_ytd": -52.18,
      "value_d": 11184154,
-     "inst_net_d": 1100346,
-     "fore_net_d": 1121790,
-     "trust_net_d": 1121790
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3324",
@@ -571,9 +571,9 @@
      "chg_qtd": -50.0,
      "chg_ytd": -24.26,
      "value_d": 2438666641,
-     "inst_net_d": 73005480,
-     "fore_net_d": -57420900,
-     "trust_net_d": -57420900
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -582,9 +582,9 @@
     "up_ratio": 33.3,
     "trading_value": 2452620871,
     "trading_volume": 3510926,
-    "inst_net_value": 74888826,
-    "foreign_net_value": -55462110,
-    "trust_net_value": -56299110
+    "inst_net_value": 783000,
+    "foreign_net_value": 837000,
+    "trust_net_value": 0
    },
    "wtd": {
     "avg_change_pct": -2.95,
@@ -592,9 +592,9 @@
     "up_ratio": 33.3,
     "trading_value": 6144850370,
     "trading_volume": 8353145,
-    "inst_net_value": 226546814,
-    "foreign_net_value": 90925687,
-    "trust_net_value": 89116687
+    "inst_net_value": 1755000,
+    "foreign_net_value": 1809000,
+    "trust_net_value": 0
    },
    "mtd": {
     "avg_change_pct": -9.87,
@@ -602,9 +602,9 @@
     "up_ratio": 0.0,
     "trading_value": 47384465740,
     "trading_volume": 57640753,
-    "inst_net_value": 278554767,
-    "foreign_net_value": 993713966,
-    "trust_net_value": 989119079
+    "inst_net_value": 53762953,
+    "foreign_net_value": 904597279,
+    "trust_net_value": 900002392
    },
    "qtd": {
     "avg_change_pct": -43.35,
@@ -669,9 +669,9 @@
      "chg_qtd": -29.98,
      "chg_ytd": -35.44,
      "value_d": 75616047,
-     "inst_net_d": 10517211,
-     "fore_net_d": 11985139,
-     "trust_net_d": 11985139
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4931",
@@ -683,9 +683,9 @@
      "chg_qtd": -50.2,
      "chg_ytd": -30.28,
      "value_d": 179775409,
-     "inst_net_d": 7493228,
-     "fore_net_d": 10551036,
-     "trust_net_d": 10551036
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -694,9 +694,9 @@
     "up_ratio": 0.0,
     "trading_value": 295491383,
     "trading_volume": 3757641,
-    "inst_net_value": 22802107,
-    "foreign_net_value": 25108710,
-    "trust_net_value": 22536175
+    "inst_net_value": 4791668,
+    "foreign_net_value": 2572535,
+    "trust_net_value": 0
    },
    "wtd": {
     "avg_change_pct": -4.14,
@@ -704,9 +704,9 @@
     "up_ratio": 0.0,
     "trading_value": 600490353,
     "trading_volume": 7580553,
-    "inst_net_value": 23030513,
-    "foreign_net_value": 25852529,
-    "trust_net_value": 27886082
+    "inst_net_value": 3372646,
+    "foreign_net_value": -2033553,
+    "trust_net_value": 0
    },
    "mtd": {
     "avg_change_pct": -9.31,
@@ -714,9 +714,9 @@
     "up_ratio": 25.0,
     "trading_value": 5989794029,
     "trading_volume": 68916016,
-    "inst_net_value": -216935912,
-    "foreign_net_value": -150315302,
-    "trust_net_value": -86981302
+    "inst_net_value": -236593779,
+    "foreign_net_value": -178201384,
+    "trust_net_value": -114867384
    },
    "qtd": {
     "avg_change_pct": -38.18,
@@ -767,9 +767,9 @@
      "chg_qtd": -48.7,
      "chg_ytd": 84.62,
      "value_d": 1386200921,
-     "inst_net_d": 94500672,
-     "fore_net_d": 122922240,
-     "trust_net_d": 122922240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8027",
@@ -781,9 +781,9 @@
      "chg_qtd": -54.5,
      "chg_ytd": -7.76,
      "value_d": 88543181,
-     "inst_net_d": -2126050,
-     "fore_net_d": -2140089,
-     "trust_net_d": -2140089
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6664",
@@ -795,9 +795,9 @@
      "chg_qtd": -37.37,
      "chg_ytd": -21.24,
      "value_d": 33811776,
-     "inst_net_d": 4684802,
-     "fore_net_d": 4857658,
-     "trust_net_d": 4857658
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3583",
@@ -823,9 +823,9 @@
      "chg_qtd": -53.66,
      "chg_ytd": -25.0,
      "value_d": 422531650,
-     "inst_net_d": 24448320,
-     "fore_net_d": 59169240,
-     "trust_net_d": 59169240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -834,9 +834,9 @@
     "up_ratio": 16.7,
     "trading_value": 2708491241,
     "trading_volume": 6280038,
-    "inst_net_value": 128188840,
-    "foreign_net_value": 13893863,
-    "trust_net_value": 364089049
+    "inst_net_value": 6681096,
+    "foreign_net_value": -170915186,
+    "trust_net_value": 179280000
    },
    "wtd": {
     "avg_change_pct": -7.19,
@@ -844,9 +844,9 @@
     "up_ratio": 0.0,
     "trading_value": 5669532922,
     "trading_volume": 12247650,
-    "inst_net_value": 64408901,
-    "foreign_net_value": 194918757,
-    "trust_net_value": 504974884
+    "inst_net_value": 58859438,
+    "foreign_net_value": -124800127,
+    "trust_net_value": 185256000
    },
    "mtd": {
     "avg_change_pct": -14.76,
@@ -854,9 +854,9 @@
     "up_ratio": 0.0,
     "trading_value": 34783212545,
     "trading_volume": 67358782,
-    "inst_net_value": -948367606,
-    "foreign_net_value": -1264181271,
-    "trust_net_value": -11747784
+    "inst_net_value": -953917069,
+    "foreign_net_value": -1583900155,
+    "trust_net_value": -331466668
    },
    "qtd": {
     "avg_change_pct": -49.74,
@@ -1005,9 +1005,9 @@
      "chg_qtd": -33.95,
      "chg_ytd": -2.07,
      "value_d": 3982751435,
-     "inst_net_d": 542285220,
-     "fore_net_d": 110211880,
-     "trust_net_d": 110211880
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -1016,9 +1016,9 @@
     "up_ratio": 0.0,
     "trading_value": 6398095692,
     "trading_volume": 40804103,
-    "inst_net_value": 344059625,
-    "foreign_net_value": -79724199,
-    "trust_net_value": 110211880
+    "inst_net_value": -198225595,
+    "foreign_net_value": -189936079,
+    "trust_net_value": 0
    },
    "wtd": {
     "avg_change_pct": -6.43,
@@ -1026,9 +1026,9 @@
     "up_ratio": 0.0,
     "trading_value": 13277214539,
     "trading_volume": 81558924,
-    "inst_net_value": -737190306,
-    "foreign_net_value": -1296645564,
-    "trust_net_value": -853222860
+    "inst_net_value": -476821946,
+    "foreign_net_value": -444158504,
+    "trust_net_value": -735800
    },
    "mtd": {
     "avg_change_pct": -17.26,
@@ -1036,9 +1036,9 @@
     "up_ratio": 0.0,
     "trading_value": 90084136135,
     "trading_volume": 436515614,
-    "inst_net_value": 237186578,
-    "foreign_net_value": -425108936,
-    "trust_net_value": 157658720
+    "inst_net_value": 497554938,
+    "foreign_net_value": 427378124,
+    "trust_net_value": 1010145780
    },
    "qtd": {
     "avg_change_pct": -38.08,
@@ -1089,9 +1089,9 @@
      "chg_qtd": -48.7,
      "chg_ytd": 84.62,
      "value_d": 1386200921,
-     "inst_net_d": 94500672,
-     "fore_net_d": 122922240,
-     "trust_net_d": 122922240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8027",
@@ -1103,9 +1103,9 @@
      "chg_qtd": -54.5,
      "chg_ytd": -7.76,
      "value_d": 88543181,
-     "inst_net_d": -2126050,
-     "fore_net_d": -2140089,
-     "trust_net_d": -2140089
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3583",
@@ -1131,9 +1131,9 @@
      "chg_qtd": -53.66,
      "chg_ytd": -25.0,
      "value_d": 422531650,
-     "inst_net_d": 24448320,
-     "fore_net_d": 59169240,
-     "trust_net_d": 59169240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3037",
@@ -1156,9 +1156,9 @@
     "up_ratio": 16.7,
     "trading_value": 18184055363,
     "trading_volume": 33290644,
-    "inst_net_value": 449423282,
-    "foreign_net_value": 1111390561,
-    "trust_net_value": -382428609
+    "inst_net_value": 332600340,
+    "foreign_net_value": 931439170,
+    "trust_net_value": -562380000
    },
    "wtd": {
     "avg_change_pct": -7.14,
@@ -1166,9 +1166,9 @@
     "up_ratio": 0.0,
     "trading_value": 38195810684,
     "trading_volume": 66958002,
-    "inst_net_value": 2357704511,
-    "foreign_net_value": 3736673376,
-    "trust_net_value": -769104065
+    "inst_net_value": 2349329990,
+    "foreign_net_value": 3414137441,
+    "trust_net_value": -1091640000
    },
    "mtd": {
     "avg_change_pct": -15.98,
@@ -1176,9 +1176,9 @@
     "up_ratio": 0.0,
     "trading_value": 273330330855,
     "trading_volume": 396526248,
-    "inst_net_value": -3102888970,
-    "foreign_net_value": 2860801254,
-    "trust_net_value": -6194632299
+    "inst_net_value": -3111263491,
+    "foreign_net_value": 2538265319,
+    "trust_net_value": -6517168234
    },
    "qtd": {
     "avg_change_pct": -52.18,
@@ -1215,9 +1215,9 @@
      "chg_qtd": -4.67,
      "chg_ytd": 110.6,
      "value_d": 4506482630,
-     "inst_net_d": 141100960,
-     "fore_net_d": -140760620,
-     "trust_net_d": -140760620
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3081",
@@ -1229,9 +1229,9 @@
      "chg_qtd": -49.35,
      "chg_ytd": 122.68,
      "value_d": 5752641550,
-     "inst_net_d": 435628830,
-     "fore_net_d": 1258098660,
-     "trust_net_d": 1258098660
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4979",
@@ -1243,9 +1243,9 @@
      "chg_qtd": -57.64,
      "chg_ytd": -25.96,
      "value_d": 2319411156,
-     "inst_net_d": 150315074,
-     "fore_net_d": 399892264,
-     "trust_net_d": 399892264
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -1254,9 +1254,9 @@
     "up_ratio": 33.3,
     "trading_value": 12578535336,
     "trading_volume": 16795027,
-    "inst_net_value": 727044864,
-    "foreign_net_value": 1517230304,
-    "trust_net_value": 1517230304
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "wtd": {
     "avg_change_pct": -9.31,
@@ -1264,9 +1264,9 @@
     "up_ratio": 33.3,
     "trading_value": 24494821697,
     "trading_volume": 33855586,
-    "inst_net_value": 1028167418,
-    "foreign_net_value": 1981164164,
-    "trust_net_value": 1981164164
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "mtd": {
     "avg_change_pct": -13.79,
@@ -1274,9 +1274,9 @@
     "up_ratio": 0.0,
     "trading_value": 166554277680,
     "trading_volume": 202409107,
-    "inst_net_value": 1113193326,
-    "foreign_net_value": 1534376323,
-    "trust_net_value": 1534376323
+    "inst_net_value": 85025908,
+    "foreign_net_value": -446787841,
+    "trust_net_value": -446787841
    },
    "qtd": {
     "avg_change_pct": -37.22,
@@ -1397,9 +1397,9 @@
      "chg_qtd": -49.05,
      "chg_ytd": -4.17,
      "value_d": 41819941,
-     "inst_net_d": -3702034,
-     "fore_net_d": -5796000,
-     "trust_net_d": -5796000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5439",
@@ -1411,9 +1411,9 @@
      "chg_qtd": -60.24,
      "chg_ytd": -68.14,
      "value_d": 128703063,
-     "inst_net_d": 21450683,
-     "fore_net_d": 21548047,
-     "trust_net_d": 21548047
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8021",
@@ -1450,9 +1450,9 @@
     "up_ratio": 0.0,
     "trading_value": 16383313189,
     "trading_volume": 31974842,
-    "inst_net_value": 469887671,
-    "foreign_net_value": 1315499013,
-    "trust_net_value": -797051245
+    "inst_net_value": 452139022,
+    "foreign_net_value": 1299746966,
+    "trust_net_value": -812803292
    },
    "wtd": {
     "avg_change_pct": -6.16,
@@ -1460,9 +1460,9 @@
     "up_ratio": 25.0,
     "trading_value": 34632665619,
     "trading_volume": 65941366,
-    "inst_net_value": 2570723162,
-    "foreign_net_value": 3885807084,
-    "trust_net_value": -1290744699
+    "inst_net_value": 2503865613,
+    "foreign_net_value": 3821760491,
+    "trust_net_value": -1354791292
    },
    "mtd": {
     "avg_change_pct": -25.18,
@@ -1470,9 +1470,9 @@
     "up_ratio": 0.0,
     "trading_value": 258262767343,
     "trading_volume": 409764748,
-    "inst_net_value": -2921506031,
-    "foreign_net_value": 3657251684,
-    "trust_net_value": -6323957816
+    "inst_net_value": -2988363580,
+    "foreign_net_value": 3593205091,
+    "trust_net_value": -6388004409
    },
    "qtd": {
     "avg_change_pct": -54.47,
@@ -1509,9 +1509,9 @@
      "chg_qtd": -59.25,
      "chg_ytd": 75.97,
      "value_d": 752366338,
-     "inst_net_d": 48642820,
-     "fore_net_d": 6745840,
-     "trust_net_d": 6745840
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3016",
@@ -1534,9 +1534,9 @@
     "up_ratio": 0.0,
     "trading_value": 942232790,
     "trading_volume": 16396038,
-    "inst_net_value": 83899066,
-    "foreign_net_value": 40422728,
-    "trust_net_value": 6745840
+    "inst_net_value": 35256246,
+    "foreign_net_value": 33676888,
+    "trust_net_value": 0
    },
    "wtd": {
     "avg_change_pct": -9.08,
@@ -1544,9 +1544,9 @@
     "up_ratio": 0.0,
     "trading_value": 1886361581,
     "trading_volume": 31423760,
-    "inst_net_value": 145226833,
-    "foreign_net_value": 90453818,
-    "trust_net_value": 31850522
+    "inst_net_value": 56722406,
+    "foreign_net_value": 58603296,
+    "trust_net_value": 0
    },
    "mtd": {
     "avg_change_pct": -22.85,
@@ -1554,9 +1554,9 @@
     "up_ratio": 0.0,
     "trading_value": 16044743299,
     "trading_volume": 222920717,
-    "inst_net_value": -290071319,
-    "foreign_net_value": -3206107,
-    "trust_net_value": 51735943
+    "inst_net_value": -378575746,
+    "foreign_net_value": -35056629,
+    "trust_net_value": 19885421
    },
    "qtd": {
     "avg_change_pct": -58.56,
@@ -1593,9 +1593,9 @@
      "chg_qtd": -31.4,
      "chg_ytd": -20.95,
      "value_d": 535662,
-     "inst_net_d": -33515,
-     "fore_net_d": -33200,
-     "trust_net_d": -33200
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -1604,9 +1604,9 @@
     "up_ratio": 0.0,
     "trading_value": 535662,
     "trading_volume": 32114,
-    "inst_net_value": -33515,
-    "foreign_net_value": -33200,
-    "trust_net_value": -33200
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "wtd": {
     "avg_change_pct": -5.14,
@@ -1614,9 +1614,9 @@
     "up_ratio": 0.0,
     "trading_value": 955956,
     "trading_volume": 56452,
-    "inst_net_value": -30212,
-    "foreign_net_value": -33200,
-    "trust_net_value": -33200
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "mtd": {
     "avg_change_pct": -4.6,
@@ -1624,9 +1624,9 @@
     "up_ratio": 0.0,
     "trading_value": 5480189,
     "trading_volume": 318734,
-    "inst_net_value": 560366,
-    "foreign_net_value": 390515,
-    "trust_net_value": 390515
+    "inst_net_value": 590578,
+    "foreign_net_value": 423715,
+    "trust_net_value": 423715
    },
    "qtd": {
     "avg_change_pct": -31.4,
@@ -1747,9 +1747,9 @@
      "chg_qtd": -49.35,
      "chg_ytd": 122.68,
      "value_d": 5752641550,
-     "inst_net_d": 435628830,
-     "fore_net_d": 1258098660,
-     "trust_net_d": 1258098660
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6223",
@@ -1761,9 +1761,9 @@
      "chg_qtd": -27.8,
      "chg_ytd": 64.44,
      "value_d": 3735191175,
-     "inst_net_d": 632548300,
-     "fore_net_d": 998311800,
-     "trust_net_d": 998311800
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4979",
@@ -1775,9 +1775,9 @@
      "chg_qtd": -57.64,
      "chg_ytd": -25.96,
      "value_d": 2319411156,
-     "inst_net_d": 150315074,
-     "fore_net_d": 399892264,
-     "trust_net_d": 399892264
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     }
    ],
    "daily": {
@@ -1786,9 +1786,9 @@
     "up_ratio": 0.0,
     "trading_value": 11807243881,
     "trading_volume": 14601867,
-    "inst_net_value": 1218492204,
-    "foreign_net_value": 2656302724,
-    "trust_net_value": 2656302724
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "wtd": {
     "avg_change_pct": -12.13,
@@ -1796,9 +1796,9 @@
     "up_ratio": 0.0,
     "trading_value": 25030201912,
     "trading_volume": 30598648,
-    "inst_net_value": 1292694508,
-    "foreign_net_value": 3182532874,
-    "trust_net_value": 3182532874
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "mtd": {
     "avg_change_pct": -14.57,
@@ -1806,9 +1806,9 @@
     "up_ratio": 0.0,
     "trading_value": 157518946925,
     "trading_volume": 177926113,
-    "inst_net_value": 1294739406,
-    "foreign_net_value": 2942682793,
-    "trust_net_value": 2942682793
+    "inst_net_value": 2044898,
+    "foreign_net_value": -239850081,
+    "trust_net_value": -239850081
    },
    "qtd": {
     "avg_change_pct": -44.93,
@@ -4242,9 +4242,9 @@
      "chg_qtd": 14.93,
      "chg_ytd": 8.7,
      "value_d": 54708293,
-     "inst_net_d": 4451040,
-     "fore_net_d": 4439744,
-     "trust_net_d": 4439744
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "7402",
@@ -4256,9 +4256,9 @@
      "chg_qtd": -28.71,
      "chg_ytd": -45.25,
      "value_d": 63278912,
-     "inst_net_d": -8589528,
-     "fore_net_d": -8645688,
-     "trust_net_d": -8645688
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6874",
@@ -4270,9 +4270,9 @@
      "chg_qtd": 19.2,
      "chg_ytd": 22.9,
      "value_d": 141087830,
-     "inst_net_d": 3189555,
-     "fore_net_d": 3411200,
-     "trust_net_d": 3411200
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6134",
@@ -4284,9 +4284,9 @@
      "chg_qtd": -21.23,
      "chg_ytd": -14.34,
      "value_d": 7877940,
-     "inst_net_d": -941597,
-     "fore_net_d": -942080,
-     "trust_net_d": -942080
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6220",
@@ -4298,9 +4298,9 @@
      "chg_qtd": -17.66,
      "chg_ytd": -20.04,
      "value_d": 1484302,
-     "inst_net_d": 335714,
-     "fore_net_d": 352750,
-     "trust_net_d": 352750
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3491",
@@ -4312,9 +4312,9 @@
      "chg_qtd": -4.67,
      "chg_ytd": 110.6,
      "value_d": 4506482630,
-     "inst_net_d": 141100960,
-     "fore_net_d": -140760620,
-     "trust_net_d": -140760620
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8050",
@@ -4326,9 +4326,9 @@
      "chg_qtd": -13.68,
      "chg_ytd": 27.38,
      "value_d": 104138301,
-     "inst_net_d": -6560330,
-     "fore_net_d": -7598819,
-     "trust_net_d": -7598819
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6156",
@@ -4340,9 +4340,9 @@
      "chg_qtd": -6.18,
      "chg_ytd": -7.87,
      "value_d": 6353329,
-     "inst_net_d": -99814,
-     "fore_net_d": -81016,
-     "trust_net_d": -81016
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4510",
@@ -4354,9 +4354,9 @@
      "chg_qtd": -24.55,
      "chg_ytd": -15.52,
      "value_d": 38364361,
-     "inst_net_d": 2124368,
-     "fore_net_d": 2128020,
-     "trust_net_d": 2128020
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3689",
@@ -4368,9 +4368,9 @@
      "chg_qtd": -19.64,
      "chg_ytd": -23.12,
      "value_d": 52013447,
-     "inst_net_d": 3053122,
-     "fore_net_d": 3974422,
-     "trust_net_d": 3974422
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5536",
@@ -4382,9 +4382,9 @@
      "chg_qtd": -31.01,
      "chg_ytd": -18.82,
      "value_d": 341302845,
-     "inst_net_d": 31440060,
-     "fore_net_d": -66672074,
-     "trust_net_d": -66672074
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4549",
@@ -4396,9 +4396,9 @@
      "chg_qtd": -18.02,
      "chg_ytd": -27.31,
      "value_d": 7667471,
-     "inst_net_d": 808497,
-     "fore_net_d": 796000,
-     "trust_net_d": 796000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6190",
@@ -4410,9 +4410,9 @@
      "chg_qtd": -20.88,
      "chg_ytd": 27.02,
      "value_d": 266562076,
-     "inst_net_d": -45798044,
-     "fore_net_d": -45510576,
-     "trust_net_d": -45510576
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6843",
@@ -4438,9 +4438,9 @@
      "chg_qtd": -19.23,
      "chg_ytd": -20.93,
      "value_d": 2190317,
-     "inst_net_d": 359757,
-     "fore_net_d": 338400,
-     "trust_net_d": 338400
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5263",
@@ -4452,9 +4452,9 @@
      "chg_qtd": -6.73,
      "chg_ytd": -19.71,
      "value_d": 15669218,
-     "inst_net_d": 3717478,
-     "fore_net_d": 664800,
-     "trust_net_d": 664800
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6629",
@@ -4480,9 +4480,9 @@
      "chg_qtd": -21.12,
      "chg_ytd": -40.75,
      "value_d": 18342970,
-     "inst_net_d": 240313,
-     "fore_net_d": 2954376,
-     "trust_net_d": 2954376
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6846",
@@ -4494,9 +4494,9 @@
      "chg_qtd": -32.05,
      "chg_ytd": -45.92,
      "value_d": 669290,
-     "inst_net_d": -79500,
-     "fore_net_d": 79500,
-     "trust_net_d": 79500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3322",
@@ -4508,9 +4508,9 @@
      "chg_qtd": -41.59,
      "chg_ytd": -57.28,
      "value_d": 988470,
-     "inst_net_d": -330396,
-     "fore_net_d": -330000,
-     "trust_net_d": -330000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3294",
@@ -4522,9 +4522,9 @@
      "chg_qtd": -32.67,
      "chg_ytd": -42.73,
      "value_d": 3346902,
-     "inst_net_d": 218609,
-     "fore_net_d": 225558,
-     "trust_net_d": 225558
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3684",
@@ -4536,7 +4536,7 @@
      "chg_qtd": -16.82,
      "chg_ytd": -31.68,
      "value_d": 604607,
-     "inst_net_d": -2332,
+     "inst_net_d": 0,
      "fore_net_d": 0,
      "trust_net_d": 0
     },
@@ -4550,9 +4550,9 @@
      "chg_qtd": -33.67,
      "chg_ytd": -54.09,
      "value_d": 13866005,
-     "inst_net_d": 438277,
-     "fore_net_d": 439204,
-     "trust_net_d": 439204
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8936",
@@ -4564,9 +4564,9 @@
      "chg_qtd": -34.79,
      "chg_ytd": -38.09,
      "value_d": 17023143,
-     "inst_net_d": 2944449,
-     "fore_net_d": 3458949,
-     "trust_net_d": 3458949
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3587",
@@ -4578,9 +4578,9 @@
      "chg_qtd": -34.8,
      "chg_ytd": -16.17,
      "value_d": 41515458,
-     "inst_net_d": -6446719,
-     "fore_net_d": -6514050,
-     "trust_net_d": -6514050
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8927",
@@ -4592,9 +4592,9 @@
      "chg_qtd": -36.53,
      "chg_ytd": -50.52,
      "value_d": 785240,
-     "inst_net_d": -168099,
-     "fore_net_d": -166600,
-     "trust_net_d": -166600
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6803",
@@ -4606,9 +4606,9 @@
      "chg_qtd": -8.43,
      "chg_ytd": -17.54,
      "value_d": 18835818,
-     "inst_net_d": 2425196,
-     "fore_net_d": 2445000,
-     "trust_net_d": 2445000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6570",
@@ -4620,9 +4620,9 @@
      "chg_qtd": -7.47,
      "chg_ytd": 14.88,
      "value_d": 3545843,
-     "inst_net_d": 970156,
-     "fore_net_d": 968000,
-     "trust_net_d": 968000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3522",
@@ -4634,9 +4634,9 @@
      "chg_qtd": -26.48,
      "chg_ytd": -52.14,
      "value_d": 61963,
-     "inst_net_d": -27570,
-     "fore_net_d": -27570,
-     "trust_net_d": -27570
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6870",
@@ -4648,9 +4648,9 @@
      "chg_qtd": 82.38,
      "chg_ytd": 149.47,
      "value_d": 262130986,
-     "inst_net_d": 14007190,
-     "fore_net_d": 13748770,
-     "trust_net_d": 13748770
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8433",
@@ -4676,9 +4676,9 @@
      "chg_qtd": -35.52,
      "chg_ytd": -23.94,
      "value_d": 1185763,
-     "inst_net_d": -21600,
-     "fore_net_d": -21600,
-     "trust_net_d": -21600
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "1781",
@@ -4690,9 +4690,9 @@
      "chg_qtd": -26.13,
      "chg_ytd": -33.21,
      "value_d": 37074,
-     "inst_net_d": -7380,
-     "fore_net_d": -7380,
-     "trust_net_d": -7380
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6219",
@@ -4718,9 +4718,9 @@
      "chg_qtd": -40.07,
      "chg_ytd": -73.51,
      "value_d": 498803,
-     "inst_net_d": 64000,
-     "fore_net_d": 64000,
-     "trust_net_d": 64000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8087",
@@ -4746,9 +4746,9 @@
      "chg_qtd": -26.39,
      "chg_ytd": -47.2,
      "value_d": 2248744,
-     "inst_net_d": -218104,
-     "fore_net_d": -218104,
-     "trust_net_d": -218104
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3564",
@@ -4760,9 +4760,9 @@
      "chg_qtd": 30.04,
      "chg_ytd": 35.95,
      "value_d": 1512563751,
-     "inst_net_d": -10151690,
-     "fore_net_d": -10042330,
-     "trust_net_d": -10042330
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8489",
@@ -4774,9 +4774,9 @@
      "chg_qtd": -8.69,
      "chg_ytd": -49.0,
      "value_d": 261079,
-     "inst_net_d": 123000,
-     "fore_net_d": 123000,
-     "trust_net_d": 123000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3479",
@@ -4788,9 +4788,9 @@
      "chg_qtd": -25.37,
      "chg_ytd": 11.05,
      "value_d": 20829109,
-     "inst_net_d": -1095997,
-     "fore_net_d": -903248,
-     "trust_net_d": -903248
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6432",
@@ -4802,9 +4802,9 @@
      "chg_qtd": -39.92,
      "chg_ytd": 13.71,
      "value_d": 2349506,
-     "inst_net_d": -38150,
-     "fore_net_d": -38150,
-     "trust_net_d": -38150
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6199",
@@ -4816,9 +4816,9 @@
      "chg_qtd": 43.14,
      "chg_ytd": 68.98,
      "value_d": 1211803530,
-     "inst_net_d": -81348828,
-     "fore_net_d": -80117500,
-     "trust_net_d": -80117500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5464",
@@ -4830,9 +4830,9 @@
      "chg_qtd": -70.35,
      "chg_ytd": 7.61,
      "value_d": 23741027,
-     "inst_net_d": -2100969,
-     "fore_net_d": -2092000,
-     "trust_net_d": -2092000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3303",
@@ -4844,9 +4844,9 @@
      "chg_qtd": -2.36,
      "chg_ytd": 6.38,
      "value_d": 3665006,
-     "inst_net_d": -819660,
-     "fore_net_d": -807500,
-     "trust_net_d": -807500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8431",
@@ -4858,9 +4858,9 @@
      "chg_qtd": -43.26,
      "chg_ytd": -43.85,
      "value_d": 33687010,
-     "inst_net_d": 11466759,
-     "fore_net_d": 11466759,
-     "trust_net_d": 11466759
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "2732",
@@ -4872,9 +4872,9 @@
      "chg_qtd": -5.71,
      "chg_ytd": -15.6,
      "value_d": 1494187,
-     "inst_net_d": 58012,
-     "fore_net_d": 59500,
-     "trust_net_d": 59500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3357",
@@ -4886,9 +4886,9 @@
      "chg_qtd": -28.12,
      "chg_ytd": 0.34,
      "value_d": 50785732,
-     "inst_net_d": -5775042,
-     "fore_net_d": -5512647,
-     "trust_net_d": -5512647
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6111",
@@ -4900,9 +4900,9 @@
      "chg_qtd": -24.19,
      "chg_ytd": -39.84,
      "value_d": 2747057,
-     "inst_net_d": -92529,
-     "fore_net_d": -89131,
-     "trust_net_d": -89131
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6821",
@@ -4914,9 +4914,9 @@
      "chg_qtd": -15.65,
      "chg_ytd": -0.14,
      "value_d": 1139600,
-     "inst_net_d": -187070,
-     "fore_net_d": -180500,
-     "trust_net_d": -180500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6840",
@@ -4928,9 +4928,9 @@
      "chg_qtd": -42.37,
      "chg_ytd": -6.56,
      "value_d": 2369625,
-     "inst_net_d": -1227381,
-     "fore_net_d": -1197000,
-     "trust_net_d": -1197000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6616",
@@ -4956,9 +4956,9 @@
      "chg_qtd": -27.76,
      "chg_ytd": -19.47,
      "value_d": 24373339,
-     "inst_net_d": -2895231,
-     "fore_net_d": -2952609,
-     "trust_net_d": -2952609
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3388",
@@ -4970,9 +4970,9 @@
      "chg_qtd": -24.38,
      "chg_ytd": 4.88,
      "value_d": 8929864,
-     "inst_net_d": -880232,
-     "fore_net_d": -899130,
-     "trust_net_d": -899130
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4442",
@@ -4984,7 +4984,7 @@
      "chg_qtd": -6.84,
      "chg_ytd": -15.29,
      "value_d": 1300450,
-     "inst_net_d": -1209600,
+     "inst_net_d": 0,
      "fore_net_d": 0,
      "trust_net_d": 0
     },
@@ -4998,9 +4998,9 @@
      "chg_qtd": -24.05,
      "chg_ytd": -36.83,
      "value_d": 184117,
-     "inst_net_d": -28710,
-     "fore_net_d": -28710,
-     "trust_net_d": -28710
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6683",
@@ -5012,9 +5012,9 @@
      "chg_qtd": -57.55,
      "chg_ytd": 62.45,
      "value_d": 310151329,
-     "inst_net_d": -12737925,
-     "fore_net_d": -17257050,
-     "trust_net_d": -17257050
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8155",
@@ -5026,9 +5026,9 @@
      "chg_qtd": -49.05,
      "chg_ytd": -4.17,
      "value_d": 41819941,
-     "inst_net_d": -3702034,
-     "fore_net_d": -5796000,
-     "trust_net_d": -5796000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6101",
@@ -5040,9 +5040,9 @@
      "chg_qtd": -0.4,
      "chg_ytd": 2.76,
      "value_d": 1751515,
-     "inst_net_d": 37287,
-     "fore_net_d": 149000,
-     "trust_net_d": 149000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4923",
@@ -5054,9 +5054,9 @@
      "chg_qtd": -41.69,
      "chg_ytd": 25.17,
      "value_d": 3935107,
-     "inst_net_d": 37268,
-     "fore_net_d": 37268,
-     "trust_net_d": 37268
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "1595",
@@ -5068,9 +5068,9 @@
      "chg_qtd": -40.45,
      "chg_ytd": 17.73,
      "value_d": 10151663,
-     "inst_net_d": -314300,
-     "fore_net_d": -251866,
-     "trust_net_d": -251866
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6104",
@@ -5082,9 +5082,9 @@
      "chg_qtd": -34.86,
      "chg_ytd": -36.32,
      "value_d": 15502013,
-     "inst_net_d": -1509430,
-     "fore_net_d": -1728400,
-     "trust_net_d": -1728400
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4541",
@@ -5096,9 +5096,9 @@
      "chg_qtd": -20.86,
      "chg_ytd": 18.33,
      "value_d": 217435256,
-     "inst_net_d": -39362212,
-     "fore_net_d": -39873454,
-     "trust_net_d": -39873454
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3516",
@@ -5110,9 +5110,9 @@
      "chg_qtd": -27.36,
      "chg_ytd": -7.75,
      "value_d": 740166,
-     "inst_net_d": -221400,
-     "fore_net_d": -221400,
-     "trust_net_d": -221400
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3188",
@@ -5124,9 +5124,9 @@
      "chg_qtd": -7.94,
      "chg_ytd": -28.86,
      "value_d": 859851,
-     "inst_net_d": -85800,
-     "fore_net_d": -85800,
-     "trust_net_d": -85800
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4129",
@@ -5138,9 +5138,9 @@
      "chg_qtd": -18.35,
      "chg_ytd": -39.2,
      "value_d": 8204139,
-     "inst_net_d": -3807062,
-     "fore_net_d": -3813600,
-     "trust_net_d": -3813600
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "2745",
@@ -5152,9 +5152,9 @@
      "chg_qtd": -12.01,
      "chg_ytd": -28.86,
      "value_d": 1405636,
-     "inst_net_d": 448200,
-     "fore_net_d": 448200,
-     "trust_net_d": 448200
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6546",
@@ -5166,9 +5166,9 @@
      "chg_qtd": -24.49,
      "chg_ytd": -28.12,
      "value_d": 4239947,
-     "inst_net_d": 63059,
-     "fore_net_d": 29152,
-     "trust_net_d": 29152
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4749",
@@ -5180,9 +5180,9 @@
      "chg_qtd": -27.81,
      "chg_ytd": -36.94,
      "value_d": 254336185,
-     "inst_net_d": 11361385,
-     "fore_net_d": 11500188,
-     "trust_net_d": 11500188
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6290",
@@ -5194,9 +5194,9 @@
      "chg_qtd": -43.75,
      "chg_ytd": -12.74,
      "value_d": 312316949,
-     "inst_net_d": -22491472,
-     "fore_net_d": -32102280,
-     "trust_net_d": -32102280
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6163",
@@ -5208,9 +5208,9 @@
      "chg_qtd": -6.24,
      "chg_ytd": -27.86,
      "value_d": 504769178,
-     "inst_net_d": -53287748,
-     "fore_net_d": -54413906,
-     "trust_net_d": -54413906
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4973",
@@ -5222,9 +5222,9 @@
      "chg_qtd": -35.07,
      "chg_ytd": 131.23,
      "value_d": 33449953,
-     "inst_net_d": 5535578,
-     "fore_net_d": 5497139,
-     "trust_net_d": 5497139
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6693",
@@ -5236,9 +5236,9 @@
      "chg_qtd": -62.22,
      "chg_ytd": -1.36,
      "value_d": 44158537,
-     "inst_net_d": -1963143,
-     "fore_net_d": -1987912,
-     "trust_net_d": -1987912
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "2756",
@@ -5250,9 +5250,9 @@
      "chg_qtd": -0.48,
      "chg_ytd": -24.52,
      "value_d": 1661482,
-     "inst_net_d": -125000,
-     "fore_net_d": -125000,
-     "trust_net_d": -125000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6903",
@@ -5264,9 +5264,9 @@
      "chg_qtd": -35.5,
      "chg_ytd": -14.14,
      "value_d": 28741053,
-     "inst_net_d": -7725674,
-     "fore_net_d": -7575491,
-     "trust_net_d": -7575491
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8147",
@@ -5278,9 +5278,9 @@
      "chg_qtd": -50.16,
      "chg_ytd": -24.4,
      "value_d": 5182477,
-     "inst_net_d": -1486543,
-     "fore_net_d": -1502264,
-     "trust_net_d": -1502264
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6015",
@@ -5292,9 +5292,9 @@
      "chg_qtd": -28.13,
      "chg_ytd": 20.0,
      "value_d": 10685048,
-     "inst_net_d": -3169401,
-     "fore_net_d": -3169401,
-     "trust_net_d": -3169401
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3548",
@@ -5306,9 +5306,9 @@
      "chg_qtd": -42.04,
      "chg_ytd": -50.28,
      "value_d": 6894973,
-     "inst_net_d": 2006682,
-     "fore_net_d": 1971200,
-     "trust_net_d": 1971200
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6187",
@@ -5320,9 +5320,9 @@
      "chg_qtd": -48.7,
      "chg_ytd": 84.62,
      "value_d": 1386200921,
-     "inst_net_d": 94500672,
-     "fore_net_d": 122922240,
-     "trust_net_d": 122922240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6576",
@@ -5334,9 +5334,9 @@
      "chg_qtd": -19.12,
      "chg_ytd": -20.22,
      "value_d": 3818773,
-     "inst_net_d": -964500,
-     "fore_net_d": -964500,
-     "trust_net_d": -964500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6603",
@@ -5348,9 +5348,9 @@
      "chg_qtd": -39.93,
      "chg_ytd": -35.93,
      "value_d": 5424709,
-     "inst_net_d": 150839,
-     "fore_net_d": 155700,
-     "trust_net_d": 155700
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4113",
@@ -5362,9 +5362,9 @@
      "chg_qtd": -26.37,
      "chg_ytd": -53.83,
      "value_d": 468894,
-     "inst_net_d": -274800,
-     "fore_net_d": -274800,
-     "trust_net_d": -274800
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "2755",
@@ -5376,9 +5376,9 @@
      "chg_qtd": -21.13,
      "chg_ytd": -33.62,
      "value_d": 1413501,
-     "inst_net_d": -469014,
-     "fore_net_d": -468000,
-     "trust_net_d": -468000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "2743",
@@ -5390,9 +5390,9 @@
      "chg_qtd": -27.2,
      "chg_ytd": -51.13,
      "value_d": 687857,
-     "inst_net_d": 232800,
-     "fore_net_d": 232800,
-     "trust_net_d": 232800
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8091",
@@ -5404,9 +5404,9 @@
      "chg_qtd": -36.18,
      "chg_ytd": 24.22,
      "value_d": 23986229,
-     "inst_net_d": 3335080,
-     "fore_net_d": 3266246,
-     "trust_net_d": 3266246
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8042",
@@ -5418,9 +5418,9 @@
      "chg_qtd": -36.59,
      "chg_ytd": 31.9,
      "value_d": 129122851,
-     "inst_net_d": 16412793,
-     "fore_net_d": 17830894,
-     "trust_net_d": 17830894
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3687",
@@ -5432,7 +5432,7 @@
      "chg_qtd": -33.91,
      "chg_ytd": -51.99,
      "value_d": 322222,
-     "inst_net_d": -3228,
+     "inst_net_d": 0,
      "fore_net_d": 0,
      "trust_net_d": 0
     },
@@ -5446,9 +5446,9 @@
      "chg_qtd": -7.08,
      "chg_ytd": -19.02,
      "value_d": 145929,
-     "inst_net_d": -15750,
-     "fore_net_d": -15750,
-     "trust_net_d": -15750
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3313",
@@ -5460,9 +5460,9 @@
      "chg_qtd": -25.26,
      "chg_ytd": -46.87,
      "value_d": 359422,
-     "inst_net_d": -23430,
-     "fore_net_d": -23430,
-     "trust_net_d": -23430
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3390",
@@ -5474,9 +5474,9 @@
      "chg_qtd": -30.97,
      "chg_ytd": -37.22,
      "value_d": 834213,
-     "inst_net_d": -313342,
-     "fore_net_d": -312000,
-     "trust_net_d": -312000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8074",
@@ -5488,9 +5488,9 @@
      "chg_qtd": -26.84,
      "chg_ytd": -25.98,
      "value_d": 7255854,
-     "inst_net_d": 837068,
-     "fore_net_d": 919212,
-     "trust_net_d": 919212
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6126",
@@ -5502,9 +5502,9 @@
      "chg_qtd": -28.64,
      "chg_ytd": -28.29,
      "value_d": 1930554,
-     "inst_net_d": -520226,
-     "fore_net_d": -507150,
-     "trust_net_d": -507150
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5289",
@@ -5516,9 +5516,9 @@
      "chg_qtd": -46.9,
      "chg_ytd": 18.92,
      "value_d": 785519365,
-     "inst_net_d": 27717840,
-     "fore_net_d": 27604815,
-     "trust_net_d": 27604815
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6509",
@@ -5530,9 +5530,9 @@
      "chg_qtd": -17.82,
      "chg_ytd": 24.35,
      "value_d": 21136246,
-     "inst_net_d": -7045957,
-     "fore_net_d": -5118075,
-     "trust_net_d": -5118075
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5309",
@@ -5544,9 +5544,9 @@
      "chg_qtd": -29.98,
      "chg_ytd": -35.44,
      "value_d": 75616047,
-     "inst_net_d": 10517211,
-     "fore_net_d": 11985139,
-     "trust_net_d": 11985139
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6469",
@@ -5558,9 +5558,9 @@
      "chg_qtd": -21.58,
      "chg_ytd": -46.05,
      "value_d": 11308231,
-     "inst_net_d": 574185,
-     "fore_net_d": 564691,
-     "trust_net_d": 564691
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3483",
@@ -5572,9 +5572,9 @@
      "chg_qtd": -43.05,
      "chg_ytd": -52.18,
      "value_d": 11184154,
-     "inst_net_d": 1100346,
-     "fore_net_d": 1121790,
-     "trust_net_d": 1121790
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3551",
@@ -5586,9 +5586,9 @@
      "chg_qtd": -20.53,
      "chg_ytd": -25.13,
      "value_d": 23438296,
-     "inst_net_d": -2944836,
-     "fore_net_d": -3112610,
-     "trust_net_d": -3112610
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5209",
@@ -5600,9 +5600,9 @@
      "chg_qtd": 13.73,
      "chg_ytd": 13.73,
      "value_d": 20312009,
-     "inst_net_d": -7953184,
-     "fore_net_d": -7968234,
-     "trust_net_d": -7968234
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6207",
@@ -5614,9 +5614,9 @@
      "chg_qtd": -55.36,
      "chg_ytd": 41.45,
      "value_d": 67024987,
-     "inst_net_d": 3854471,
-     "fore_net_d": 4152244,
-     "trust_net_d": 4152244
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4503",
@@ -5628,9 +5628,9 @@
      "chg_qtd": -22.15,
      "chg_ytd": -53.12,
      "value_d": 1417591,
-     "inst_net_d": -263181,
-     "fore_net_d": -263200,
-     "trust_net_d": -263200
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6510",
@@ -5642,9 +5642,9 @@
      "chg_qtd": -33.44,
      "chg_ytd": -10.72,
      "value_d": 1213217905,
-     "inst_net_d": -48737640,
-     "fore_net_d": 257737680,
-     "trust_net_d": 257737680
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8027",
@@ -5656,9 +5656,9 @@
      "chg_qtd": -54.5,
      "chg_ytd": -7.76,
      "value_d": 88543181,
-     "inst_net_d": -2126050,
-     "fore_net_d": -2140089,
-     "trust_net_d": -2140089
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6284",
@@ -5670,9 +5670,9 @@
      "chg_qtd": -30.56,
      "chg_ytd": -35.9,
      "value_d": 6818175,
-     "inst_net_d": 1440495,
-     "fore_net_d": 1312500,
-     "trust_net_d": 1312500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6547",
@@ -5684,9 +5684,9 @@
      "chg_qtd": -39.5,
      "chg_ytd": 0.0,
      "value_d": 61623274,
-     "inst_net_d": 8179444,
-     "fore_net_d": 7273444,
-     "trust_net_d": 7273444
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5201",
@@ -5698,9 +5698,9 @@
      "chg_qtd": -15.69,
      "chg_ytd": -44.32,
      "value_d": 810160,
-     "inst_net_d": -278482,
-     "fore_net_d": -277750,
-     "trust_net_d": -277750
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3362",
@@ -5712,9 +5712,9 @@
      "chg_qtd": -53.45,
      "chg_ytd": -14.59,
      "value_d": 35190942,
-     "inst_net_d": 144394,
-     "fore_net_d": 249068,
-     "trust_net_d": 249068
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6982",
@@ -5740,9 +5740,9 @@
      "chg_qtd": -17.71,
      "chg_ytd": -28.18,
      "value_d": 11739977,
-     "inst_net_d": -337824,
-     "fore_net_d": -481982,
-     "trust_net_d": -481982
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6179",
@@ -5754,9 +5754,9 @@
      "chg_qtd": -31.54,
      "chg_ytd": -14.16,
      "value_d": 26583014,
-     "inst_net_d": 466459,
-     "fore_net_d": 819628,
-     "trust_net_d": 819628
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8096",
@@ -5768,9 +5768,9 @@
      "chg_qtd": -46.38,
      "chg_ytd": -7.16,
      "value_d": 48217662,
-     "inst_net_d": -2897583,
-     "fore_net_d": -2793650,
-     "trust_net_d": -2793650
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3141",
@@ -5782,9 +5782,9 @@
      "chg_qtd": -34.94,
      "chg_ytd": 9.68,
      "value_d": 23017702,
-     "inst_net_d": -2915415,
-     "fore_net_d": -3723994,
-     "trust_net_d": -3723994
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5291",
@@ -5796,9 +5796,9 @@
      "chg_qtd": -39.12,
      "chg_ytd": 38.89,
      "value_d": 4735295,
-     "inst_net_d": 726450,
-     "fore_net_d": 679875,
-     "trust_net_d": 679875
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5439",
@@ -5810,9 +5810,9 @@
      "chg_qtd": -60.24,
      "chg_ytd": -68.14,
      "value_d": 128703063,
-     "inst_net_d": 21450683,
-     "fore_net_d": 21548047,
-     "trust_net_d": 21548047
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6894",
@@ -5824,9 +5824,9 @@
      "chg_qtd": -25.62,
      "chg_ytd": 22.6,
      "value_d": 6724424,
-     "inst_net_d": -3147357,
-     "fore_net_d": -2953500,
-     "trust_net_d": -2953500
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6664",
@@ -5838,9 +5838,9 @@
      "chg_qtd": -37.37,
      "chg_ytd": -21.24,
      "value_d": 33811776,
-     "inst_net_d": 4684802,
-     "fore_net_d": 4857658,
-     "trust_net_d": 4857658
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4542",
@@ -5852,9 +5852,9 @@
      "chg_qtd": -55.52,
      "chg_ytd": 74.06,
      "value_d": 65922827,
-     "inst_net_d": 12415950,
-     "fore_net_d": 12415950,
-     "trust_net_d": 12415950
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5245",
@@ -5866,9 +5866,9 @@
      "chg_qtd": -34.05,
      "chg_ytd": -35.45,
      "value_d": 934331,
-     "inst_net_d": -49624,
-     "fore_net_d": -55000,
-     "trust_net_d": -55000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5457",
@@ -5880,9 +5880,9 @@
      "chg_qtd": -2.67,
      "chg_ytd": -41.91,
      "value_d": 62521310,
-     "inst_net_d": 85984,
-     "fore_net_d": 3372178,
-     "trust_net_d": 3372178
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5450",
@@ -5908,9 +5908,9 @@
      "chg_qtd": -19.47,
      "chg_ytd": 29.48,
      "value_d": 2729016,
-     "inst_net_d": -639000,
-     "fore_net_d": -639000,
-     "trust_net_d": -639000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3272",
@@ -5922,9 +5922,9 @@
      "chg_qtd": -35.63,
      "chg_ytd": -54.18,
      "value_d": 358197,
-     "inst_net_d": -26940,
-     "fore_net_d": -26940,
-     "trust_net_d": -26940
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8171",
@@ -5936,9 +5936,9 @@
      "chg_qtd": -27.88,
      "chg_ytd": -38.52,
      "value_d": 1543680,
-     "inst_net_d": -300000,
-     "fore_net_d": -300000,
-     "trust_net_d": -300000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6904",
@@ -5964,9 +5964,9 @@
      "chg_qtd": -59.25,
      "chg_ytd": 75.97,
      "value_d": 752366338,
-     "inst_net_d": 48642820,
-     "fore_net_d": 6745840,
-     "trust_net_d": 6745840
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3219",
@@ -5978,9 +5978,9 @@
      "chg_qtd": -47.76,
      "chg_ytd": -9.49,
      "value_d": 51041954,
-     "inst_net_d": 7396860,
-     "fore_net_d": 7859143,
-     "trust_net_d": 7859143
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6584",
@@ -5992,9 +5992,9 @@
      "chg_qtd": -54.44,
      "chg_ytd": -29.11,
      "value_d": 45520954,
-     "inst_net_d": -6112116,
-     "fore_net_d": -5635614,
-     "trust_net_d": -5635614
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4168",
@@ -6006,9 +6006,9 @@
      "chg_qtd": -13.2,
      "chg_ytd": -24.66,
      "value_d": 3349999,
-     "inst_net_d": 573134,
-     "fore_net_d": 562600,
-     "trust_net_d": 562600
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4760",
@@ -6020,9 +6020,9 @@
      "chg_qtd": -28.19,
      "chg_ytd": 10.88,
      "value_d": 69504244,
-     "inst_net_d": 11599159,
-     "fore_net_d": 8309268,
-     "trust_net_d": 8309268
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4931",
@@ -6034,9 +6034,9 @@
      "chg_qtd": -50.2,
      "chg_ytd": -30.28,
      "value_d": 179775409,
-     "inst_net_d": 7493228,
-     "fore_net_d": 10551036,
-     "trust_net_d": 10551036
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3707",
@@ -6048,9 +6048,9 @@
      "chg_qtd": -45.84,
      "chg_ytd": -20.85,
      "value_d": 63684386,
-     "inst_net_d": 282285,
-     "fore_net_d": 757188,
-     "trust_net_d": 757188
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3081",
@@ -6062,9 +6062,9 @@
      "chg_qtd": -49.35,
      "chg_ytd": 122.68,
      "value_d": 5752641550,
-     "inst_net_d": 435628830,
-     "fore_net_d": 1258098660,
-     "trust_net_d": 1258098660
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4772",
@@ -6076,9 +6076,9 @@
      "chg_qtd": -40.89,
      "chg_ytd": -49.68,
      "value_d": 52985668,
-     "inst_net_d": 2701092,
-     "fore_net_d": 3614070,
-     "trust_net_d": 3614070
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6624",
@@ -6090,9 +6090,9 @@
      "chg_qtd": -20.39,
      "chg_ytd": -55.02,
      "value_d": 405121,
-     "inst_net_d": -30754,
-     "fore_net_d": -30450,
-     "trust_net_d": -30450
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3122",
@@ -6104,9 +6104,9 @@
      "chg_qtd": -31.4,
      "chg_ytd": -20.95,
      "value_d": 535662,
-     "inst_net_d": -33515,
-     "fore_net_d": -33200,
-     "trust_net_d": -33200
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3284",
@@ -6118,9 +6118,9 @@
      "chg_qtd": -32.41,
      "chg_ytd": -36.56,
      "value_d": 1200010,
-     "inst_net_d": -40350,
-     "fore_net_d": -40350,
-     "trust_net_d": -40350
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6913",
@@ -6132,9 +6132,9 @@
      "chg_qtd": -13.23,
      "chg_ytd": -6.3,
      "value_d": 10308771,
-     "inst_net_d": -1222709,
-     "fore_net_d": -1338000,
-     "trust_net_d": -1338000
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6425",
@@ -6146,9 +6146,9 @@
      "chg_qtd": -12.66,
      "chg_ytd": -18.92,
      "value_d": 73084348,
-     "inst_net_d": -5784615,
-     "fore_net_d": -6066825,
-     "trust_net_d": -6066825
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3512",
@@ -6160,9 +6160,9 @@
      "chg_qtd": -16.15,
      "chg_ytd": -26.48,
      "value_d": 410979,
-     "inst_net_d": -48300,
-     "fore_net_d": -48300,
-     "trust_net_d": -48300
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8299",
@@ -6174,9 +6174,9 @@
      "chg_qtd": -33.95,
      "chg_ytd": -2.07,
      "value_d": 3982751435,
-     "inst_net_d": 542285220,
-     "fore_net_d": 110211880,
-     "trust_net_d": 110211880
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8111",
@@ -6188,9 +6188,9 @@
      "chg_qtd": -36.44,
      "chg_ytd": -31.15,
      "value_d": 109625584,
-     "inst_net_d": 21848954,
-     "fore_net_d": 22414644,
-     "trust_net_d": 22414644
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3324",
@@ -6202,9 +6202,9 @@
      "chg_qtd": -50.0,
      "chg_ytd": -24.26,
      "value_d": 2438666641,
-     "inst_net_d": 73005480,
-     "fore_net_d": -57420900,
-     "trust_net_d": -57420900
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6223",
@@ -6216,9 +6216,9 @@
      "chg_qtd": -27.8,
      "chg_ytd": 64.44,
      "value_d": 3735191175,
-     "inst_net_d": 632548300,
-     "fore_net_d": 998311800,
-     "trust_net_d": 998311800
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "8054",
@@ -6230,9 +6230,9 @@
      "chg_qtd": -35.21,
      "chg_ytd": -59.72,
      "value_d": 65640880,
-     "inst_net_d": -8176400,
-     "fore_net_d": -7837281,
-     "trust_net_d": -7837281
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3680",
@@ -6244,9 +6244,9 @@
      "chg_qtd": -37.57,
      "chg_ytd": -2.67,
      "value_d": 314940434,
-     "inst_net_d": -114938208,
-     "fore_net_d": -113196006,
-     "trust_net_d": -113196006
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3207",
@@ -6258,9 +6258,9 @@
      "chg_qtd": -15.85,
      "chg_ytd": -53.42,
      "value_d": 17137105,
-     "inst_net_d": -3533546,
-     "fore_net_d": -3533546,
-     "trust_net_d": -3533546
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "2221",
@@ -6272,9 +6272,9 @@
      "chg_qtd": -35.44,
      "chg_ytd": 325.0,
      "value_d": 890266197,
-     "inst_net_d": -52149412,
-     "fore_net_d": -46206510,
-     "trust_net_d": -46206510
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3131",
@@ -6286,9 +6286,9 @@
      "chg_qtd": -53.66,
      "chg_ytd": -25.0,
      "value_d": 422531650,
-     "inst_net_d": 24448320,
-     "fore_net_d": 59169240,
-     "trust_net_d": 59169240
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "3691",
@@ -6300,9 +6300,9 @@
      "chg_qtd": -14.64,
      "chg_ytd": 27.02,
      "value_d": 150705704,
-     "inst_net_d": -17053890,
-     "fore_net_d": 6203946,
-     "trust_net_d": 6203946
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6538",
@@ -6314,9 +6314,9 @@
      "chg_qtd": -48.74,
      "chg_ytd": 171.98,
      "value_d": 359851528,
-     "inst_net_d": 20444380,
-     "fore_net_d": 19245355,
-     "trust_net_d": 19245355
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "6150",
@@ -6328,9 +6328,9 @@
      "chg_qtd": 28.77,
      "chg_ytd": 26.0,
      "value_d": 358004242,
-     "inst_net_d": 32084325,
-     "fore_net_d": 32759263,
-     "trust_net_d": 32759263
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "4979",
@@ -6342,9 +6342,9 @@
      "chg_qtd": -57.64,
      "chg_ytd": -25.96,
      "value_d": 2319411156,
-     "inst_net_d": 150315074,
-     "fore_net_d": 399892264,
-     "trust_net_d": 399892264
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "5321",
@@ -6356,9 +6356,9 @@
      "chg_qtd": -40.25,
      "chg_ytd": 11.89,
      "value_d": 15100250,
-     "inst_net_d": -3361557,
-     "fore_net_d": -3361557,
-     "trust_net_d": -3361557
+     "inst_net_d": 0,
+     "fore_net_d": 0,
+     "trust_net_d": 0
     },
     {
      "stock_id": "7713",
@@ -6381,9 +6381,9 @@
     "up_ratio": 15.8,
     "trading_value": 37359569333,
     "trading_volume": 157116463,
-    "inst_net_value": 1839287417,
-    "foreign_net_value": 2688069446,
-    "trust_net_value": 2688069446
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "wtd": {
     "avg_change_pct": -2.9,
@@ -6391,9 +6391,9 @@
     "up_ratio": 13.8,
     "trading_value": 78141834113,
     "trading_volume": 315938784,
-    "inst_net_value": 1024376400,
-    "foreign_net_value": 2622121206,
-    "trust_net_value": 2622121206
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
    },
    "mtd": {
     "avg_change_pct": -6.12,
@@ -6401,9 +6401,9 @@
     "up_ratio": 23.5,
     "trading_value": 515581792867,
     "trading_volume": 1840873996,
-    "inst_net_value": 3811395459,
-    "foreign_net_value": 5413632281,
-    "trust_net_value": 5413632281
+    "inst_net_value": 2787019060,
+    "foreign_net_value": 2791511075,
+    "trust_net_value": 2791511075
    },
    "qtd": {
     "avg_change_pct": -26.32,
