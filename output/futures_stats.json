@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:38:24",
+ "generated_at": "2026-12-18T00:26:20",
  "trade_date": "2026-12-17",
  "base_dates": {
   "daily": "2026-12-16",
@@ -96,57 +96,57 @@
    }
   },
   {
-   "name": "矽晶圓",
+   "name": "光通訊",
    "stock_count": 1,
    "stocks": [
     {
-     "stock_id": "3532",
-     "stock_name": "台勝科",
-     "close": 189.0,
-     "chg_daily": 9.88,
-     "chg_wtd": 10.53,
-     "chg_mtd": -5.74,
-     "chg_qtd": -59.87,
-     "chg_ytd": 98.74,
-     "value_d": 481638650,
-     "inst_net_d": 55782594,
-     "fore_net_d": -14273280,
-     "trust_net_d": 54054000
+     "stock_id": "3081",
+     "stock_name": "聯亞",
+     "close": 1560.0,
+     "chg_daily": 9.86,
+     "chg_wtd": 2.3,
+     "chg_mtd": 1.96,
+     "chg_qtd": -42.12,
+     "chg_ytd": 154.49,
+     "value_d": 4658615940,
+     "inst_net_d": -750693840,
+     "fore_net_d": -715593840,
+     "trust_net_d": -715593840
     }
    ],
    "daily": {
-    "avg_change_pct": 9.88,
-    "median_change_pct": 9.88,
+    "avg_change_pct": 9.86,
+    "median_change_pct": 9.86,
     "up_ratio": 100.0,
-    "trading_value": 481638650,
-    "trading_volume": 2606200,
-    "inst_net_value": 55782594,
-    "foreign_net_value": -14273280,
-    "trust_net_value": 54054000
+    "trading_value": 4658615940,
+    "trading_volume": 3019458,
+    "inst_net_value": -750693840,
+    "foreign_net_value": -715593840,
+    "trust_net_value": -715593840
    },
    "wtd": {
-    "avg_change_pct": 10.53,
-    "median_change_pct": 10.53,
+    "avg_change_pct": 2.3,
+    "median_change_pct": 2.3,
     "up_ratio": 100.0,
-    "trading_value": 2060942149,
-    "trading_volume": 12186581,
-    "inst_net_value": 251905626,
-    "foreign_net_value": 93060576,
-    "trust_net_value": 170100000
+    "trading_value": 25874216485,
+    "trading_volume": 18573196,
+    "inst_net_value": -1009725600,
+    "foreign_net_value": 2058941040,
+    "trust_net_value": 2058941040
    },
    "mtd": {
-    "avg_change_pct": -5.74,
-    "median_change_pct": -5.74,
-    "up_ratio": 0.0,
-    "trading_value": 8658422479,
-    "trading_volume": 44637885,
-    "inst_net_value": -550669077,
-    "foreign_net_value": -88305903,
-    "trust_net_value": -193347000
+    "avg_change_pct": 1.96,
+    "median_change_pct": 1.96,
+    "up_ratio": 100.0,
+    "trading_value": 84685563345,
+    "trading_volume": 53143530,
+    "inst_net_value": -1552972200,
+    "foreign_net_value": 1757996760,
+    "trust_net_value": 1757996760
    },
    "qtd": {
-    "avg_change_pct": -59.87,
-    "median_change_pct": -59.87,
+    "avg_change_pct": -42.12,
+    "median_change_pct": -42.12,
     "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
@@ -155,8 +155,8 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 98.74,
-    "median_change_pct": 98.74,
+    "avg_change_pct": 154.49,
+    "median_change_pct": 154.49,
     "up_ratio": 100.0,
     "trading_value": null,
     "trading_volume": null,
@@ -265,8 +265,22 @@
   },
   {
    "name": "銅箔基板(CCL)",
-   "stock_count": 3,
+   "stock_count": 5,
    "stocks": [
+    {
+     "stock_id": "6274",
+     "stock_name": "台燿",
+     "close": 627.0,
+     "chg_daily": 10.0,
+     "chg_wtd": 5.03,
+     "chg_mtd": -21.63,
+     "chg_qtd": -58.75,
+     "chg_ytd": 26.92,
+     "value_d": 2376751117,
+     "inst_net_d": 164881563,
+     "fore_net_d": 127726797,
+     "trust_net_d": 127726797
+    },
     {
      "stock_id": "1303",
      "stock_name": "南亞",
@@ -296,6 +310,20 @@
      "trust_net_d": -13442000
     },
     {
+     "stock_id": "8358",
+     "stock_name": "金居",
+     "close": 275.0,
+     "chg_daily": 8.48,
+     "chg_wtd": 5.57,
+     "chg_mtd": -4.18,
+     "chg_qtd": -44.44,
+     "chg_ytd": -0.72,
+     "value_d": 3504484506,
+     "inst_net_d": -148413925,
+     "fore_net_d": -103710475,
+     "trust_net_d": -103710475
+    },
+    {
      "stock_id": "2383",
      "stock_name": "台光電",
      "close": 4010.0,
@@ -311,38 +339,38 @@
     }
    ],
    "daily": {
-    "avg_change_pct": 8.69,
+    "avg_change_pct": 8.91,
     "median_change_pct": 9.88,
     "up_ratio": 100.0,
-    "trading_value": 36697838493,
-    "trading_volume": 85663815,
-    "inst_net_value": -1857983508,
-    "foreign_net_value": -3132867637,
-    "trust_net_value": 600238870
+    "trading_value": 42579074116,
+    "trading_volume": 102465479,
+    "inst_net_value": -1841515870,
+    "foreign_net_value": -3108851315,
+    "trust_net_value": 624255192
    },
    "wtd": {
-    "avg_change_pct": 6.74,
-    "median_change_pct": 11.66,
-    "up_ratio": 66.7,
-    "trading_value": 142428067405,
-    "trading_volume": 396429408,
-    "inst_net_value": -512674626,
-    "foreign_net_value": 433408240,
-    "trust_net_value": -3624634899
+    "avg_change_pct": 6.16,
+    "median_change_pct": 5.57,
+    "up_ratio": 80.0,
+    "trading_value": 174475951847,
+    "trading_volume": 478845039,
+    "inst_net_value": 1768443576,
+    "foreign_net_value": 2735476283,
+    "trust_net_value": -1322566856
    },
    "mtd": {
-    "avg_change_pct": -0.0,
-    "median_change_pct": 1.13,
-    "up_ratio": 66.7,
-    "trading_value": 637742241938,
-    "trading_volume": 1332856550,
-    "inst_net_value": 636827883,
-    "foreign_net_value": -11060735399,
-    "trust_net_value": 10685009632
+    "avg_change_pct": -5.16,
+    "median_change_pct": -4.18,
+    "up_ratio": 40.0,
+    "trading_value": 824194446031,
+    "trading_volume": 1689787031,
+    "inst_net_value": 918549389,
+    "foreign_net_value": -5693334404,
+    "trust_net_value": 16052410627
    },
    "qtd": {
-    "avg_change_pct": -17.14,
-    "median_change_pct": -17.01,
+    "avg_change_pct": -30.92,
+    "median_change_pct": -18.74,
     "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
@@ -351,9 +379,9 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 252.42,
-    "median_change_pct": 257.97,
-    "up_ratio": 100.0,
+    "avg_change_pct": 156.69,
+    "median_change_pct": 143.77,
+    "up_ratio": 80.0,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -516,93 +544,23 @@
    }
   },
   {
-   "name": "BBU",
-   "stock_count": 2,
-   "stocks": [
-    {
-     "stock_id": "2301",
-     "stock_name": "光寶科",
-     "close": 213.5,
-     "chg_daily": 9.77,
-     "chg_wtd": 8.65,
-     "chg_mtd": 1.43,
-     "chg_qtd": -23.61,
-     "chg_ytd": 30.58,
-     "value_d": 2421451147,
-     "inst_net_d": 677666080,
-     "fore_net_d": 590084964,
-     "trust_net_d": 81562978
-    },
-    {
-     "stock_id": "2308",
-     "stock_name": "台達電",
-     "close": 1035.0,
-     "chg_daily": 6.59,
-     "chg_wtd": 8.38,
-     "chg_mtd": -11.16,
-     "chg_qtd": -45.24,
-     "chg_ytd": 7.48,
-     "value_d": 13020340965,
-     "inst_net_d": 892393560,
-     "fore_net_d": 497344410,
-     "trust_net_d": 356101065
-    }
-   ],
-   "daily": {
-    "avg_change_pct": 8.18,
-    "median_change_pct": 8.18,
-    "up_ratio": 100.0,
-    "trading_value": 15441792112,
-    "trading_volume": 24342388,
-    "inst_net_value": 1570059640,
-    "foreign_net_value": 1087429374,
-    "trust_net_value": 437664043
-   },
-   "wtd": {
-    "avg_change_pct": 8.51,
-    "median_change_pct": 8.51,
-    "up_ratio": 100.0,
-    "trading_value": 68041447952,
-    "trading_volume": 109272248,
-    "inst_net_value": 1804785049,
-    "foreign_net_value": 3778257705,
-    "trust_net_value": -609167035
-   },
-   "mtd": {
-    "avg_change_pct": -4.87,
-    "median_change_pct": -4.87,
-    "up_ratio": 50.0,
-    "trading_value": 272970844814,
-    "trading_volume": 409712744,
-    "inst_net_value": -3456926906,
-    "foreign_net_value": 2900884521,
-    "trust_net_value": -4726846387
-   },
-   "qtd": {
-    "avg_change_pct": -34.43,
-    "median_change_pct": -34.43,
-    "up_ratio": 0.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   },
-   "ytd": {
-    "avg_change_pct": 19.03,
-    "median_change_pct": 19.03,
-    "up_ratio": 100.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   }
-  },
-  {
    "name": "矽光子CPO",
-   "stock_count": 3,
+   "stock_count": 5,
    "stocks": [
+    {
+     "stock_id": "3081",
+     "stock_name": "聯亞",
+     "close": 1560.0,
+     "chg_daily": 9.86,
+     "chg_wtd": 2.3,
+     "chg_mtd": 1.96,
+     "chg_qtd": -42.12,
+     "chg_ytd": 154.49,
+     "value_d": 4658615940,
+     "inst_net_d": -750693840,
+     "fore_net_d": -715593840,
+     "trust_net_d": -715593840
+    },
     {
      "stock_id": "2360",
      "stock_name": "致茂",
@@ -616,6 +574,20 @@
      "inst_net_d": -396986040,
      "fore_net_d": -481356360,
      "trust_net_d": 84660000
+    },
+    {
+     "stock_id": "6223",
+     "stock_name": "旺矽",
+     "close": 4160.0,
+     "chg_daily": 9.19,
+     "chg_wtd": 4.52,
+     "chg_mtd": -3.7,
+     "chg_qtd": -18.83,
+     "chg_ytd": 84.89,
+     "value_d": 6056828715,
+     "inst_net_d": -1310470720,
+     "fore_net_d": -697353280,
+     "trust_net_d": -697353280
     },
     {
      "stock_id": "3711",
@@ -647,37 +619,37 @@
     }
    ],
    "daily": {
-    "avg_change_pct": 7.23,
-    "median_change_pct": 8.54,
+    "avg_change_pct": 8.14,
+    "median_change_pct": 9.19,
     "up_ratio": 100.0,
-    "trading_value": 83552812588,
-    "trading_volume": 55270095,
-    "inst_net_value": 858894438,
-    "foreign_net_value": -2237490600,
-    "trust_net_value": 1375301206
+    "trading_value": 94268257243,
+    "trading_volume": 59757677,
+    "inst_net_value": -1202270122,
+    "foreign_net_value": -3650437720,
+    "trust_net_value": -37645914
    },
    "wtd": {
-    "avg_change_pct": 4.65,
+    "avg_change_pct": 4.15,
     "median_change_pct": 3.98,
     "up_ratio": 100.0,
-    "trading_value": 341127958191,
-    "trading_volume": 236311716,
-    "inst_net_value": -10306837554,
-    "foreign_net_value": -22055049842,
-    "trust_net_value": -3294476832
+    "trading_value": 385384848796,
+    "trading_volume": 259606985,
+    "inst_net_value": -12352478034,
+    "foreign_net_value": -19929170242,
+    "trust_net_value": -1168597232
    },
    "mtd": {
-    "avg_change_pct": -8.89,
-    "median_change_pct": -8.33,
-    "up_ratio": 0.0,
-    "trading_value": 1125770842292,
-    "trading_volume": 736036162,
-    "inst_net_value": -87916006172,
-    "foreign_net_value": -97033575914,
-    "trust_net_value": -7095359358
+    "avg_change_pct": -5.68,
+    "median_change_pct": -5.15,
+    "up_ratio": 20.0,
+    "trading_value": 1268234667027,
+    "trading_volume": 802515014,
+    "inst_net_value": -89517542212,
+    "foreign_net_value": -94366706514,
+    "trust_net_value": -4428489958
    },
    "qtd": {
-    "avg_change_pct": -30.66,
+    "avg_change_pct": -30.59,
     "median_change_pct": -24.04,
     "up_ratio": 0.0,
     "trading_value": null,
@@ -687,9 +659,415 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 59.88,
-    "median_change_pct": 34.84,
+    "avg_change_pct": 83.8,
+    "median_change_pct": 84.89,
     "up_ratio": 100.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   }
+  },
+  {
+   "name": "液冷散熱",
+   "stock_count": 3,
+   "stocks": [
+    {
+     "stock_id": "3324",
+     "stock_name": "雙鴻",
+     "close": 863.0,
+     "chg_daily": 9.94,
+     "chg_wtd": 5.76,
+     "chg_mtd": -1.03,
+     "chg_qtd": -43.59,
+     "chg_ytd": -14.55,
+     "value_d": 3917467732,
+     "inst_net_d": 704567008,
+     "fore_net_d": 602010677,
+     "trust_net_d": 602010677
+    },
+    {
+     "stock_id": "3017",
+     "stock_name": "奇鋐",
+     "close": 2580.0,
+     "chg_daily": 9.32,
+     "chg_wtd": 12.91,
+     "chg_mtd": -14.57,
+     "chg_qtd": -24.89,
+     "chg_ytd": 70.86,
+     "value_d": 9716269230,
+     "inst_net_d": -283325280,
+     "fore_net_d": -1526784660,
+     "trust_net_d": 1286313180
+    },
+    {
+     "stock_id": "2421",
+     "stock_name": "建準",
+     "close": 122.5,
+     "chg_daily": 4.7,
+     "chg_wtd": 3.38,
+     "chg_mtd": -2.0,
+     "chg_qtd": -23.68,
+     "chg_ytd": -23.68,
+     "value_d": 97266650,
+     "inst_net_d": 25590128,
+     "fore_net_d": 27783980,
+     "trust_net_d": -857500
+    }
+   ],
+   "daily": {
+    "avg_change_pct": 7.99,
+    "median_change_pct": 9.32,
+    "up_ratio": 100.0,
+    "trading_value": 13731003612,
+    "trading_volume": 9244491,
+    "inst_net_value": 446831856,
+    "foreign_net_value": -896990003,
+    "trust_net_value": 1887466357
+   },
+   "wtd": {
+    "avg_change_pct": 7.35,
+    "median_change_pct": 5.76,
+    "up_ratio": 100.0,
+    "trading_value": 50194882623,
+    "trading_volume": 38193317,
+    "inst_net_value": 1552928680,
+    "foreign_net_value": 1028337477,
+    "trust_net_value": 364704825
+   },
+   "mtd": {
+    "avg_change_pct": -5.87,
+    "median_change_pct": -2.0,
+    "up_ratio": 0.0,
+    "trading_value": 172570861430,
+    "trading_volume": 120960403,
+    "inst_net_value": 805405669,
+    "foreign_net_value": 98695143,
+    "trust_net_value": 1370723865
+   },
+   "qtd": {
+    "avg_change_pct": -30.72,
+    "median_change_pct": -24.89,
+    "up_ratio": 0.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   },
+   "ytd": {
+    "avg_change_pct": 10.88,
+    "median_change_pct": -14.55,
+    "up_ratio": 33.3,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   }
+  },
+  {
+   "name": "MLCC",
+   "stock_count": 3,
+   "stocks": [
+    {
+     "stock_id": "2492",
+     "stock_name": "華新科",
+     "close": 240.5,
+     "chg_daily": 9.82,
+     "chg_wtd": 12.91,
+     "chg_mtd": 5.02,
+     "chg_qtd": -19.7,
+     "chg_ytd": 105.56,
+     "value_d": 4764837235,
+     "inst_net_d": -239258780,
+     "fore_net_d": -286309478,
+     "trust_net_d": -1202500
+    },
+    {
+     "stock_id": "6173",
+     "stock_name": "信昌電",
+     "close": 157.0,
+     "chg_daily": 9.79,
+     "chg_wtd": 9.03,
+     "chg_mtd": -0.32,
+     "chg_qtd": -45.58,
+     "chg_ytd": 132.94,
+     "value_d": 958290477,
+     "inst_net_d": -77159534,
+     "fore_net_d": -94652474,
+     "trust_net_d": -94652474
+    },
+    {
+     "stock_id": "2327",
+     "stock_name": "國巨*",
+     "close": 351.0,
+     "chg_daily": 4.31,
+     "chg_wtd": 6.04,
+     "chg_mtd": -5.9,
+     "chg_qtd": -35.95,
+     "chg_ytd": 51.95,
+     "value_d": 16069309094,
+     "inst_net_d": -237670875,
+     "fore_net_d": -121048668,
+     "trust_net_d": -9647937
+    }
+   ],
+   "daily": {
+    "avg_change_pct": 7.97,
+    "median_change_pct": 9.79,
+    "up_ratio": 100.0,
+    "trading_value": 21792436806,
+    "trading_volume": 73015929,
+    "inst_net_value": -554089189,
+    "foreign_net_value": -502010620,
+    "trust_net_value": -105502911
+   },
+   "wtd": {
+    "avg_change_pct": 9.33,
+    "median_change_pct": 9.03,
+    "up_ratio": 100.0,
+    "trading_value": 67549302441,
+    "trading_volume": 240484287,
+    "inst_net_value": 874532268,
+    "foreign_net_value": 1851153416,
+    "trust_net_value": -1696485211
+   },
+   "mtd": {
+    "avg_change_pct": -0.4,
+    "median_change_pct": -0.32,
+    "up_ratio": 33.3,
+    "trading_value": 245945656868,
+    "trading_volume": 807534817,
+    "inst_net_value": -5046551078,
+    "foreign_net_value": -3056411986,
+    "trust_net_value": -2329034179
+   },
+   "qtd": {
+    "avg_change_pct": -33.74,
+    "median_change_pct": -35.95,
+    "up_ratio": 0.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   },
+   "ytd": {
+    "avg_change_pct": 96.81,
+    "median_change_pct": 105.56,
+    "up_ratio": 100.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   }
+  },
+  {
+   "name": "被動元件",
+   "stock_count": 3,
+   "stocks": [
+    {
+     "stock_id": "2492",
+     "stock_name": "華新科",
+     "close": 240.5,
+     "chg_daily": 9.82,
+     "chg_wtd": 12.91,
+     "chg_mtd": 5.02,
+     "chg_qtd": -19.7,
+     "chg_ytd": 105.56,
+     "value_d": 4764837235,
+     "inst_net_d": -239258780,
+     "fore_net_d": -286309478,
+     "trust_net_d": -1202500
+    },
+    {
+     "stock_id": "6173",
+     "stock_name": "信昌電",
+     "close": 157.0,
+     "chg_daily": 9.79,
+     "chg_wtd": 9.03,
+     "chg_mtd": -0.32,
+     "chg_qtd": -45.58,
+     "chg_ytd": 132.94,
+     "value_d": 958290477,
+     "inst_net_d": -77159534,
+     "fore_net_d": -94652474,
+     "trust_net_d": -94652474
+    },
+    {
+     "stock_id": "2327",
+     "stock_name": "國巨*",
+     "close": 351.0,
+     "chg_daily": 4.31,
+     "chg_wtd": 6.04,
+     "chg_mtd": -5.9,
+     "chg_qtd": -35.95,
+     "chg_ytd": 51.95,
+     "value_d": 16069309094,
+     "inst_net_d": -237670875,
+     "fore_net_d": -121048668,
+     "trust_net_d": -9647937
+    }
+   ],
+   "daily": {
+    "avg_change_pct": 7.97,
+    "median_change_pct": 9.79,
+    "up_ratio": 100.0,
+    "trading_value": 21792436806,
+    "trading_volume": 73015929,
+    "inst_net_value": -554089189,
+    "foreign_net_value": -502010620,
+    "trust_net_value": -105502911
+   },
+   "wtd": {
+    "avg_change_pct": 9.33,
+    "median_change_pct": 9.03,
+    "up_ratio": 100.0,
+    "trading_value": 67549302441,
+    "trading_volume": 240484287,
+    "inst_net_value": 874532268,
+    "foreign_net_value": 1851153416,
+    "trust_net_value": -1696485211
+   },
+   "mtd": {
+    "avg_change_pct": -0.4,
+    "median_change_pct": -0.32,
+    "up_ratio": 33.3,
+    "trading_value": 245945656868,
+    "trading_volume": 807534817,
+    "inst_net_value": -5046551078,
+    "foreign_net_value": -3056411986,
+    "trust_net_value": -2329034179
+   },
+   "qtd": {
+    "avg_change_pct": -33.74,
+    "median_change_pct": -35.95,
+    "up_ratio": 0.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   },
+   "ytd": {
+    "avg_change_pct": 96.81,
+    "median_change_pct": 105.56,
+    "up_ratio": 100.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   }
+  },
+  {
+   "name": "BBU",
+   "stock_count": 4,
+   "stocks": [
+    {
+     "stock_id": "2301",
+     "stock_name": "光寶科",
+     "close": 213.5,
+     "chg_daily": 9.77,
+     "chg_wtd": 8.65,
+     "chg_mtd": 1.43,
+     "chg_qtd": -23.61,
+     "chg_ytd": 30.58,
+     "value_d": 2421451147,
+     "inst_net_d": 677666080,
+     "fore_net_d": 590084964,
+     "trust_net_d": 81562978
+    },
+    {
+     "stock_id": "6121",
+     "stock_name": "新普",
+     "close": 304.0,
+     "chg_daily": 6.67,
+     "chg_wtd": 10.14,
+     "chg_mtd": 7.99,
+     "chg_qtd": -19.36,
+     "chg_ytd": -15.32,
+     "value_d": 370935771,
+     "inst_net_d": 117016288,
+     "fore_net_d": -106918928,
+     "trust_net_d": -106918928
+    },
+    {
+     "stock_id": "2308",
+     "stock_name": "台達電",
+     "close": 1035.0,
+     "chg_daily": 6.59,
+     "chg_wtd": 8.38,
+     "chg_mtd": -11.16,
+     "chg_qtd": -45.24,
+     "chg_ytd": 7.48,
+     "value_d": 13020340965,
+     "inst_net_d": 892393560,
+     "fore_net_d": 497344410,
+     "trust_net_d": 356101065
+    },
+    {
+     "stock_id": "3211",
+     "stock_name": "順達",
+     "close": 168.5,
+     "chg_daily": 6.31,
+     "chg_wtd": 0.9,
+     "chg_mtd": -14.68,
+     "chg_qtd": -57.72,
+     "chg_ytd": -50.0,
+     "value_d": 207172375,
+     "inst_net_d": 23666836,
+     "fore_net_d": 23002440,
+     "trust_net_d": 23002440
+    }
+   ],
+   "daily": {
+    "avg_change_pct": 7.33,
+    "median_change_pct": 6.63,
+    "up_ratio": 100.0,
+    "trading_value": 16019900258,
+    "trading_volume": 26823376,
+    "inst_net_value": 1710742764,
+    "foreign_net_value": 1003512886,
+    "trust_net_value": 353747555
+   },
+   "wtd": {
+    "avg_change_pct": 7.02,
+    "median_change_pct": 8.51,
+    "up_ratio": 100.0,
+    "trading_value": 70313737558,
+    "trading_volume": 120675987,
+    "inst_net_value": 2056985897,
+    "foreign_net_value": 3750562579,
+    "trust_net_value": -636862161
+   },
+   "mtd": {
+    "avg_change_pct": -4.11,
+    "median_change_pct": -4.87,
+    "up_ratio": 50.0,
+    "trading_value": 279970447851,
+    "trading_volume": 443017426,
+    "inst_net_value": -3397755620,
+    "foreign_net_value": 2654572207,
+    "trust_net_value": -4973158701
+   },
+   "qtd": {
+    "avg_change_pct": -36.48,
+    "median_change_pct": -34.43,
+    "up_ratio": 0.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   },
+   "ytd": {
+    "avg_change_pct": -6.82,
+    "median_change_pct": -3.92,
+    "up_ratio": 50.0,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -852,71 +1230,99 @@
    }
   },
   {
-   "name": "MLCC",
-   "stock_count": 2,
+   "name": "先進封裝",
+   "stock_count": 4,
    "stocks": [
     {
-     "stock_id": "2492",
-     "stock_name": "華新科",
-     "close": 240.5,
-     "chg_daily": 9.82,
-     "chg_wtd": 12.91,
-     "chg_mtd": 5.02,
-     "chg_qtd": -19.7,
-     "chg_ytd": 105.56,
-     "value_d": 4764837235,
-     "inst_net_d": -239258780,
-     "fore_net_d": -286309478,
-     "trust_net_d": -1202500
+     "stock_id": "3374",
+     "stock_name": "精材",
+     "close": 279.0,
+     "chg_daily": 9.84,
+     "chg_wtd": -4.62,
+     "chg_mtd": -23.03,
+     "chg_qtd": -38.61,
+     "chg_ytd": 100.72,
+     "value_d": 1326825863,
+     "inst_net_d": -8528472,
+     "fore_net_d": -43307217,
+     "trust_net_d": -43307217
     },
     {
-     "stock_id": "2327",
-     "stock_name": "國巨*",
-     "close": 351.0,
-     "chg_daily": 4.31,
-     "chg_wtd": 6.04,
-     "chg_mtd": -5.9,
-     "chg_qtd": -35.95,
-     "chg_ytd": 51.95,
-     "value_d": 16069309094,
-     "inst_net_d": -237670875,
-     "fore_net_d": -121048668,
-     "trust_net_d": -9647937
+     "stock_id": "3711",
+     "stock_name": "日月光投控",
+     "close": 534.0,
+     "chg_daily": 8.54,
+     "chg_wtd": 8.98,
+     "chg_mtd": -5.15,
+     "chg_qtd": -24.04,
+     "chg_ytd": 113.17,
+     "value_d": 9754326868,
+     "inst_net_d": 365897868,
+     "fore_net_d": -6634950,
+     "trust_net_d": 286383666
+    },
+    {
+     "stock_id": "6239",
+     "stock_name": "力成",
+     "close": 193.5,
+     "chg_daily": 4.88,
+     "chg_wtd": 2.11,
+     "chg_mtd": -10.62,
+     "chg_qtd": -33.16,
+     "chg_ytd": 11.85,
+     "value_d": 740519479,
+     "inst_net_d": 88203879,
+     "fore_net_d": 78274040,
+     "trust_net_d": -8610363
+    },
+    {
+     "stock_id": "2330",
+     "stock_name": "台積電",
+     "close": 2090.0,
+     "chg_daily": 3.47,
+     "chg_wtd": 3.98,
+     "chg_mtd": -8.33,
+     "chg_qtd": -15.73,
+     "chg_ytd": 34.84,
+     "value_d": 71009412831,
+     "inst_net_d": 889982610,
+     "fore_net_d": -1749499290,
+     "trust_net_d": 1004257540
     }
    ],
    "daily": {
-    "avg_change_pct": 7.06,
-    "median_change_pct": 7.06,
+    "avg_change_pct": 6.68,
+    "median_change_pct": 6.71,
     "up_ratio": 100.0,
-    "trading_value": 20834146329,
-    "trading_volume": 66766913,
-    "inst_net_value": -476929655,
-    "foreign_net_value": -407358146,
-    "trust_net_value": -10850437
+    "trading_value": 82831085041,
+    "trading_volume": 61104858,
+    "inst_net_value": 1335555885,
+    "foreign_net_value": -1721167417,
+    "trust_net_value": 1238723626
    },
    "wtd": {
-    "avg_change_pct": 9.48,
-    "median_change_pct": 9.48,
-    "up_ratio": 100.0,
-    "trading_value": 64524274636,
-    "trading_volume": 219389822,
-    "inst_net_value": 893930089,
-    "foreign_net_value": 1946852609,
-    "trust_net_value": -1600786018
+    "avg_change_pct": 2.61,
+    "median_change_pct": 3.05,
+    "up_ratio": 75.0,
+    "trading_value": 339669509618,
+    "trading_volume": 284611016,
+    "inst_net_value": -8859191136,
+    "foreign_net_value": -20868857192,
+    "trust_net_value": -843003993
    },
    "mtd": {
-    "avg_change_pct": -0.44,
-    "median_change_pct": -0.44,
-    "up_ratio": 50.0,
-    "trading_value": 230885732957,
-    "trading_volume": 718321712,
-    "inst_net_value": -4437482452,
-    "foreign_net_value": -2907614294,
-    "trust_net_value": -2180236487
+    "avg_change_pct": -11.79,
+    "median_change_pct": -9.48,
+    "up_ratio": 0.0,
+    "trading_value": 1129340310839,
+    "trading_volume": 898738056,
+    "inst_net_value": -86593192529,
+    "foreign_net_value": -95194733088,
+    "trust_net_value": -4733478879
    },
    "qtd": {
-    "avg_change_pct": -27.82,
-    "median_change_pct": -27.82,
+    "avg_change_pct": -27.89,
+    "median_change_pct": -28.6,
     "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
@@ -925,177 +1331,9 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 78.75,
-    "median_change_pct": 78.75,
+    "avg_change_pct": 65.15,
+    "median_change_pct": 67.78,
     "up_ratio": 100.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   }
-  },
-  {
-   "name": "被動元件",
-   "stock_count": 2,
-   "stocks": [
-    {
-     "stock_id": "2492",
-     "stock_name": "華新科",
-     "close": 240.5,
-     "chg_daily": 9.82,
-     "chg_wtd": 12.91,
-     "chg_mtd": 5.02,
-     "chg_qtd": -19.7,
-     "chg_ytd": 105.56,
-     "value_d": 4764837235,
-     "inst_net_d": -239258780,
-     "fore_net_d": -286309478,
-     "trust_net_d": -1202500
-    },
-    {
-     "stock_id": "2327",
-     "stock_name": "國巨*",
-     "close": 351.0,
-     "chg_daily": 4.31,
-     "chg_wtd": 6.04,
-     "chg_mtd": -5.9,
-     "chg_qtd": -35.95,
-     "chg_ytd": 51.95,
-     "value_d": 16069309094,
-     "inst_net_d": -237670875,
-     "fore_net_d": -121048668,
-     "trust_net_d": -9647937
-    }
-   ],
-   "daily": {
-    "avg_change_pct": 7.06,
-    "median_change_pct": 7.06,
-    "up_ratio": 100.0,
-    "trading_value": 20834146329,
-    "trading_volume": 66766913,
-    "inst_net_value": -476929655,
-    "foreign_net_value": -407358146,
-    "trust_net_value": -10850437
-   },
-   "wtd": {
-    "avg_change_pct": 9.48,
-    "median_change_pct": 9.48,
-    "up_ratio": 100.0,
-    "trading_value": 64524274636,
-    "trading_volume": 219389822,
-    "inst_net_value": 893930089,
-    "foreign_net_value": 1946852609,
-    "trust_net_value": -1600786018
-   },
-   "mtd": {
-    "avg_change_pct": -0.44,
-    "median_change_pct": -0.44,
-    "up_ratio": 50.0,
-    "trading_value": 230885732957,
-    "trading_volume": 718321712,
-    "inst_net_value": -4437482452,
-    "foreign_net_value": -2907614294,
-    "trust_net_value": -2180236487
-   },
-   "qtd": {
-    "avg_change_pct": -27.82,
-    "median_change_pct": -27.82,
-    "up_ratio": 0.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   },
-   "ytd": {
-    "avg_change_pct": 78.75,
-    "median_change_pct": 78.75,
-    "up_ratio": 100.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   }
-  },
-  {
-   "name": "液冷散熱",
-   "stock_count": 2,
-   "stocks": [
-    {
-     "stock_id": "3017",
-     "stock_name": "奇鋐",
-     "close": 2580.0,
-     "chg_daily": 9.32,
-     "chg_wtd": 12.91,
-     "chg_mtd": -14.57,
-     "chg_qtd": -24.89,
-     "chg_ytd": 70.86,
-     "value_d": 9716269230,
-     "inst_net_d": -283325280,
-     "fore_net_d": -1526784660,
-     "trust_net_d": 1286313180
-    },
-    {
-     "stock_id": "2421",
-     "stock_name": "建準",
-     "close": 122.5,
-     "chg_daily": 4.7,
-     "chg_wtd": 3.38,
-     "chg_mtd": -2.0,
-     "chg_qtd": -23.68,
-     "chg_ytd": -23.68,
-     "value_d": 97266650,
-     "inst_net_d": 25590128,
-     "fore_net_d": 27783980,
-     "trust_net_d": -857500
-    }
-   ],
-   "daily": {
-    "avg_change_pct": 7.01,
-    "median_change_pct": 7.01,
-    "up_ratio": 100.0,
-    "trading_value": 9813535880,
-    "trading_volume": 4647490,
-    "inst_net_value": -257735152,
-    "foreign_net_value": -1499000680,
-    "trust_net_value": 1285455680
-   },
-   "wtd": {
-    "avg_change_pct": 8.14,
-    "median_change_pct": 8.14,
-    "up_ratio": 100.0,
-    "trading_value": 34310996974,
-    "trading_volume": 18141157,
-    "inst_net_value": 1229359775,
-    "foreign_net_value": 644496652,
-    "trust_net_value": -19136000
-   },
-   "mtd": {
-    "avg_change_pct": -8.28,
-    "median_change_pct": -8.28,
-    "up_ratio": 0.0,
-    "trading_value": 115632529434,
-    "trading_volume": 55657971,
-    "inst_net_value": 780449435,
-    "foreign_net_value": -948033242,
-    "trust_net_value": 323995480
-   },
-   "qtd": {
-    "avg_change_pct": -24.28,
-    "median_change_pct": -24.28,
-    "up_ratio": 0.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   },
-   "ytd": {
-    "avg_change_pct": 23.59,
-    "median_change_pct": 23.59,
-    "up_ratio": 50.0,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -1216,8 +1454,148 @@
    }
   },
   {
+   "name": "機器人",
+   "stock_count": 6,
+   "stocks": [
+    {
+     "stock_id": "2049",
+     "stock_name": "上銀",
+     "close": 320.5,
+     "chg_daily": 9.95,
+     "chg_wtd": 11.48,
+     "chg_mtd": 6.48,
+     "chg_qtd": -4.33,
+     "chg_ytd": 65.21,
+     "value_d": 2000490991,
+     "inst_net_d": 348450164,
+     "fore_net_d": 265710204,
+     "trust_net_d": 20832500
+    },
+    {
+     "stock_id": "6188",
+     "stock_name": "廣明",
+     "close": 50.9,
+     "chg_daily": 9.82,
+     "chg_wtd": 9.11,
+     "chg_mtd": 10.53,
+     "chg_qtd": -18.04,
+     "chg_ytd": -52.43,
+     "value_d": 84782619,
+     "inst_net_d": 38942063,
+     "fore_net_d": 39193356,
+     "trust_net_d": 39193356
+    },
+    {
+     "stock_id": "2308",
+     "stock_name": "台達電",
+     "close": 1035.0,
+     "chg_daily": 6.59,
+     "chg_wtd": 8.38,
+     "chg_mtd": -11.16,
+     "chg_qtd": -45.24,
+     "chg_ytd": 7.48,
+     "value_d": 13020340965,
+     "inst_net_d": 892393560,
+     "fore_net_d": 497344410,
+     "trust_net_d": 356101065
+    },
+    {
+     "stock_id": "1504",
+     "stock_name": "東元",
+     "close": 57.4,
+     "chg_daily": 3.99,
+     "chg_wtd": 2.32,
+     "chg_mtd": -4.17,
+     "chg_qtd": -16.93,
+     "chg_ytd": -31.67,
+     "value_d": 147698708,
+     "inst_net_d": 64104779,
+     "fore_net_d": 60141309,
+     "trust_net_d": -2353400
+    },
+    {
+     "stock_id": "1590",
+     "stock_name": "亞德客-KY",
+     "close": 968.0,
+     "chg_daily": 3.42,
+     "chg_wtd": 4.09,
+     "chg_mtd": -3.68,
+     "chg_qtd": -19.33,
+     "chg_ytd": 4.09,
+     "value_d": 802556651,
+     "inst_net_d": 257488,
+     "fore_net_d": 89083104,
+     "trust_net_d": -89056000
+    },
+    {
+     "stock_id": "2317",
+     "stock_name": "鴻海",
+     "close": 216.0,
+     "chg_daily": 1.89,
+     "chg_wtd": 4.85,
+     "chg_mtd": -5.05,
+     "chg_qtd": -14.12,
+     "chg_ytd": -6.29,
+     "value_d": 5503018337,
+     "inst_net_d": 1174020264,
+     "fore_net_d": 1001306880,
+     "trust_net_d": 14405688
+    }
+   ],
+   "daily": {
+    "avg_change_pct": 5.94,
+    "median_change_pct": 5.29,
+    "up_ratio": 100.0,
+    "trading_value": 21558888271,
+    "trading_volume": 49653461,
+    "inst_net_value": 2518168318,
+    "foreign_net_value": 1952779263,
+    "trust_net_value": 339123209
+   },
+   "wtd": {
+    "avg_change_pct": 6.7,
+    "median_change_pct": 6.62,
+    "up_ratio": 100.0,
+    "trading_value": 94841639810,
+    "trading_volume": 229948947,
+    "inst_net_value": 5026254577,
+    "foreign_net_value": 8293375546,
+    "trust_net_value": -1117730937
+   },
+   "mtd": {
+    "avg_change_pct": -1.18,
+    "median_change_pct": -3.93,
+    "up_ratio": 33.3,
+    "trading_value": 355569575802,
+    "trading_volume": 776926542,
+    "inst_net_value": 89058583,
+    "foreign_net_value": 11586512726,
+    "trust_net_value": -8836151090
+   },
+   "qtd": {
+    "avg_change_pct": -19.66,
+    "median_change_pct": -17.48,
+    "up_ratio": 0.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   },
+   "ytd": {
+    "avg_change_pct": -2.27,
+    "median_change_pct": -1.1,
+    "up_ratio": 50.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   }
+  },
+  {
    "name": "半導體封測",
-   "stock_count": 7,
+   "stock_count": 10,
    "stocks": [
     {
      "stock_id": "2449",
@@ -1232,6 +1610,20 @@
      "inst_net_d": 378901380,
      "fore_net_d": 131630912,
      "trust_net_d": 220848000
+    },
+    {
+     "stock_id": "3374",
+     "stock_name": "精材",
+     "close": 279.0,
+     "chg_daily": 9.84,
+     "chg_wtd": -4.62,
+     "chg_mtd": -23.03,
+     "chg_qtd": -38.61,
+     "chg_ytd": 100.72,
+     "value_d": 1326825863,
+     "inst_net_d": -8528472,
+     "fore_net_d": -43307217,
+     "trust_net_d": -43307217
     },
     {
      "stock_id": "3711",
@@ -1260,6 +1652,20 @@
      "inst_net_d": 21852892,
      "fore_net_d": -5669532,
      "trust_net_d": -412000
+    },
+    {
+     "stock_id": "6147",
+     "stock_name": "頎邦",
+     "close": 136.0,
+     "chg_daily": 5.02,
+     "chg_wtd": 7.09,
+     "chg_mtd": -2.51,
+     "chg_qtd": -35.08,
+     "chg_ytd": 152.32,
+     "value_d": 2544128817,
+     "inst_net_d": -150894992,
+     "fore_net_d": -345262520,
+     "trust_net_d": -345262520
     },
     {
      "stock_id": "8150",
@@ -1316,41 +1722,55 @@
      "inst_net_d": -1470369,
      "fore_net_d": -2249319,
      "trust_net_d": 0
+    },
+    {
+     "stock_id": "3264",
+     "stock_name": "欣銓",
+     "close": 153.5,
+     "chg_daily": 0.66,
+     "chg_wtd": 3.02,
+     "chg_mtd": -6.4,
+     "chg_qtd": -36.96,
+     "chg_ytd": 23.29,
+     "value_d": 2359519794,
+     "inst_net_d": -885850035,
+     "fore_net_d": -814437230,
+     "trust_net_d": -814437230
     }
    ],
    "daily": {
-    "avg_change_pct": 5.88,
-    "median_change_pct": 4.97,
+    "avg_change_pct": 5.67,
+    "median_change_pct": 4.99,
     "up_ratio": 100.0,
-    "trading_value": 14965024096,
-    "trading_volume": 55195229,
-    "inst_net_value": 918445945,
-    "foreign_net_value": 270348314,
-    "trust_net_value": 483533403
+    "trading_value": 21195498570,
+    "trading_volume": 94087207,
+    "inst_net_value": -126827554,
+    "foreign_net_value": -932658653,
+    "trust_net_value": -719473564
    },
    "wtd": {
-    "avg_change_pct": 3.25,
-    "median_change_pct": 3.64,
-    "up_ratio": 71.4,
-    "trading_value": 60665878592,
-    "trading_volume": 245995218,
-    "inst_net_value": 801139088,
-    "foreign_net_value": 2005453695,
-    "trust_net_value": -2755248603
+    "avg_change_pct": 2.83,
+    "median_change_pct": 3.33,
+    "up_ratio": 70.0,
+    "trading_value": 87487600276,
+    "trading_volume": 404994364,
+    "inst_net_value": 2415227414,
+    "foreign_net_value": 2486500747,
+    "trust_net_value": -2274201551
    },
    "mtd": {
-    "avg_change_pct": -8.48,
-    "median_change_pct": -10.62,
-    "up_ratio": 14.3,
-    "trading_value": 226688745965,
-    "trading_volume": 844585325,
-    "inst_net_value": -1183777194,
-    "foreign_net_value": -5055442294,
-    "trust_net_value": 3484613241
+    "avg_change_pct": -9.13,
+    "median_change_pct": -10.36,
+    "up_ratio": 10.0,
+    "trading_value": 323776549953,
+    "trading_volume": 1342252133,
+    "inst_net_value": 2298839443,
+    "foreign_net_value": -2951750009,
+    "trust_net_value": 5588305526
    },
    "qtd": {
-    "avg_change_pct": -30.56,
-    "median_change_pct": -33.16,
+    "avg_change_pct": -32.46,
+    "median_change_pct": -35.34,
     "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
@@ -1359,107 +1779,9 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 20.18,
-    "median_change_pct": 11.85,
-    "up_ratio": 71.4,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   }
-  },
-  {
-   "name": "先進封裝",
-   "stock_count": 3,
-   "stocks": [
-    {
-     "stock_id": "3711",
-     "stock_name": "日月光投控",
-     "close": 534.0,
-     "chg_daily": 8.54,
-     "chg_wtd": 8.98,
-     "chg_mtd": -5.15,
-     "chg_qtd": -24.04,
-     "chg_ytd": 113.17,
-     "value_d": 9754326868,
-     "inst_net_d": 365897868,
-     "fore_net_d": -6634950,
-     "trust_net_d": 286383666
-    },
-    {
-     "stock_id": "6239",
-     "stock_name": "力成",
-     "close": 193.5,
-     "chg_daily": 4.88,
-     "chg_wtd": 2.11,
-     "chg_mtd": -10.62,
-     "chg_qtd": -33.16,
-     "chg_ytd": 11.85,
-     "value_d": 740519479,
-     "inst_net_d": 88203879,
-     "fore_net_d": 78274040,
-     "trust_net_d": -8610363
-    },
-    {
-     "stock_id": "2330",
-     "stock_name": "台積電",
-     "close": 2090.0,
-     "chg_daily": 3.47,
-     "chg_wtd": 3.98,
-     "chg_mtd": -8.33,
-     "chg_qtd": -15.73,
-     "chg_ytd": 34.84,
-     "value_d": 71009412831,
-     "inst_net_d": 889982610,
-     "fore_net_d": -1749499290,
-     "trust_net_d": 1004257540
-    }
-   ],
-   "daily": {
-    "avg_change_pct": 5.63,
-    "median_change_pct": 4.88,
-    "up_ratio": 100.0,
-    "trading_value": 81504259178,
-    "trading_volume": 56332511,
-    "inst_net_value": 1344084357,
-    "foreign_net_value": -1677860200,
-    "trust_net_value": 1282030843
-   },
-   "wtd": {
-    "avg_change_pct": 5.02,
-    "median_change_pct": 3.98,
-    "up_ratio": 100.0,
-    "trading_value": 327983688751,
-    "trading_volume": 238938237,
-    "inst_net_value": -10743763596,
-    "foreign_net_value": -22696987394,
-    "trust_net_value": -2671134195
-   },
-   "mtd": {
-    "avg_change_pct": -8.04,
-    "median_change_pct": -8.33,
-    "up_ratio": 0.0,
-    "trading_value": 1084784483340,
-    "trading_volume": 761342232,
-    "inst_net_value": -88970891351,
-    "foreign_net_value": -97695292350,
-    "trust_net_value": -7234038141
-   },
-   "qtd": {
-    "avg_change_pct": -24.31,
-    "median_change_pct": -24.04,
-    "up_ratio": 0.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   },
-   "ytd": {
-    "avg_change_pct": 53.29,
-    "median_change_pct": 34.84,
-    "up_ratio": 100.0,
+    "avg_change_pct": 41.76,
+    "median_change_pct": 31.11,
+    "up_ratio": 80.0,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -1469,7 +1791,7 @@
   },
   {
    "name": "記憶體",
-   "stock_count": 7,
+   "stock_count": 9,
    "stocks": [
     {
      "stock_id": "2344",
@@ -1484,6 +1806,20 @@
      "inst_net_d": 1725100425,
      "fore_net_d": -1142230162,
      "trust_net_d": 2822809275
+    },
+    {
+     "stock_id": "3260",
+     "stock_name": "威剛",
+     "close": 313.0,
+     "chg_daily": 7.75,
+     "chg_wtd": 22.03,
+     "chg_mtd": 10.99,
+     "chg_qtd": -17.09,
+     "chg_ytd": 11.99,
+     "value_d": 6270609620,
+     "inst_net_d": 1225288580,
+     "fore_net_d": -284064089,
+     "trust_net_d": -284064089
     },
     {
      "stock_id": "2408",
@@ -1568,41 +1904,55 @@
      "inst_net_d": 36664691,
      "fore_net_d": 10227329,
      "trust_net_d": 10084445
+    },
+    {
+     "stock_id": "8299",
+     "stock_name": "群聯",
+     "close": 1560.0,
+     "chg_daily": 0.0,
+     "chg_wtd": 1.3,
+     "chg_mtd": -10.09,
+     "chg_qtd": -27.44,
+     "chg_ytd": 7.59,
+     "value_d": 7921694860,
+     "inst_net_d": -380661840,
+     "fore_net_d": -1005331080,
+     "trust_net_d": -1005331080
     }
    ],
    "daily": {
-    "avg_change_pct": 5.48,
+    "avg_change_pct": 5.12,
     "median_change_pct": 4.88,
-    "up_ratio": 100.0,
-    "trading_value": 38598059965,
-    "trading_volume": 302363103,
-    "inst_net_value": 2100560592,
-    "foreign_net_value": -981747051,
-    "trust_net_value": 2890321469
+    "up_ratio": 88.9,
+    "trading_value": 52790364445,
+    "trading_volume": 327870658,
+    "inst_net_value": 2945187332,
+    "foreign_net_value": -2271142220,
+    "trust_net_value": 1600926300
    },
    "wtd": {
-    "avg_change_pct": 4.93,
+    "avg_change_pct": 6.42,
     "median_change_pct": 3.7,
     "up_ratio": 100.0,
-    "trading_value": 120751652904,
-    "trading_volume": 999280942,
-    "inst_net_value": 1804665809,
-    "foreign_net_value": -2962101125,
-    "trust_net_value": 2778729489
+    "trading_value": 158767102241,
+    "trading_volume": 1066451839,
+    "inst_net_value": 5068553264,
+    "foreign_net_value": -5045607389,
+    "trust_net_value": 695223225
    },
    "mtd": {
-    "avg_change_pct": -7.39,
+    "avg_change_pct": -5.65,
     "median_change_pct": -8.75,
-    "up_ratio": 0.0,
-    "trading_value": 406928212179,
-    "trading_volume": 3067570507,
-    "inst_net_value": 2330884094,
-    "foreign_net_value": 1200100874,
-    "trust_net_value": 634326829
+    "up_ratio": 11.1,
+    "trading_value": 507172842373,
+    "trading_volume": 3203502000,
+    "inst_net_value": 8273752349,
+    "foreign_net_value": 858317333,
+    "trust_net_value": 292543288
    },
    "qtd": {
-    "avg_change_pct": -38.22,
-    "median_change_pct": -37.33,
+    "avg_change_pct": -34.67,
+    "median_change_pct": -34.93,
     "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
@@ -1611,8 +1961,8 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 42.9,
-    "median_change_pct": 38.92,
+    "avg_change_pct": 35.54,
+    "median_change_pct": 36.2,
     "up_ratio": 100.0,
     "trading_value": null,
     "trading_volume": null,
@@ -1622,225 +1972,99 @@
    }
   },
   {
-   "name": "機器人",
-   "stock_count": 5,
-   "stocks": [
-    {
-     "stock_id": "2049",
-     "stock_name": "上銀",
-     "close": 320.5,
-     "chg_daily": 9.95,
-     "chg_wtd": 11.48,
-     "chg_mtd": 6.48,
-     "chg_qtd": -4.33,
-     "chg_ytd": 65.21,
-     "value_d": 2000490991,
-     "inst_net_d": 348450164,
-     "fore_net_d": 265710204,
-     "trust_net_d": 20832500
-    },
-    {
-     "stock_id": "2308",
-     "stock_name": "台達電",
-     "close": 1035.0,
-     "chg_daily": 6.59,
-     "chg_wtd": 8.38,
-     "chg_mtd": -11.16,
-     "chg_qtd": -45.24,
-     "chg_ytd": 7.48,
-     "value_d": 13020340965,
-     "inst_net_d": 892393560,
-     "fore_net_d": 497344410,
-     "trust_net_d": 356101065
-    },
-    {
-     "stock_id": "1504",
-     "stock_name": "東元",
-     "close": 57.4,
-     "chg_daily": 3.99,
-     "chg_wtd": 2.32,
-     "chg_mtd": -4.17,
-     "chg_qtd": -16.93,
-     "chg_ytd": -31.67,
-     "value_d": 147698708,
-     "inst_net_d": 64104779,
-     "fore_net_d": 60141309,
-     "trust_net_d": -2353400
-    },
-    {
-     "stock_id": "1590",
-     "stock_name": "亞德客-KY",
-     "close": 968.0,
-     "chg_daily": 3.42,
-     "chg_wtd": 4.09,
-     "chg_mtd": -3.68,
-     "chg_qtd": -19.33,
-     "chg_ytd": 4.09,
-     "value_d": 802556651,
-     "inst_net_d": 257488,
-     "fore_net_d": 89083104,
-     "trust_net_d": -89056000
-    },
-    {
-     "stock_id": "2317",
-     "stock_name": "鴻海",
-     "close": 216.0,
-     "chg_daily": 1.89,
-     "chg_wtd": 4.85,
-     "chg_mtd": -5.05,
-     "chg_qtd": -14.12,
-     "chg_ytd": -6.29,
-     "value_d": 5503018337,
-     "inst_net_d": 1174020264,
-     "fore_net_d": 1001306880,
-     "trust_net_d": 14405688
-    }
-   ],
-   "daily": {
-    "avg_change_pct": 5.17,
-    "median_change_pct": 3.99,
-    "up_ratio": 100.0,
-    "trading_value": 21474105652,
-    "trading_volume": 47955582,
-    "inst_net_value": 2479226255,
-    "foreign_net_value": 1913585907,
-    "trust_net_value": 299929853
-   },
-   "wtd": {
-    "avg_change_pct": 6.22,
-    "median_change_pct": 4.85,
-    "up_ratio": 100.0,
-    "trading_value": 94633723377,
-    "trading_volume": 225571932,
-    "inst_net_value": 4991052646,
-    "foreign_net_value": 8258992800,
-    "trust_net_value": -1152113683
-   },
-   "mtd": {
-    "avg_change_pct": -3.52,
-    "median_change_pct": -4.17,
-    "up_ratio": 20.0,
-    "trading_value": 354462484639,
-    "trading_volume": 754414778,
-    "inst_net_value": 145458684,
-    "foreign_net_value": 11636721504,
-    "trust_net_value": -8785942312
-   },
-   "qtd": {
-    "avg_change_pct": -19.99,
-    "median_change_pct": -16.93,
-    "up_ratio": 0.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   },
-   "ytd": {
-    "avg_change_pct": 7.76,
-    "median_change_pct": 4.09,
-    "up_ratio": 60.0,
-    "trading_value": null,
-    "trading_volume": null,
-    "inst_net_value": null,
-    "foreign_net_value": null,
-    "trust_net_value": null
-   }
-  },
-  {
-   "name": "電源供應器",
+   "name": "矽晶圓",
    "stock_count": 4,
    "stocks": [
     {
-     "stock_id": "2301",
-     "stock_name": "光寶科",
-     "close": 213.5,
-     "chg_daily": 9.77,
-     "chg_wtd": 8.65,
-     "chg_mtd": 1.43,
-     "chg_qtd": -23.61,
-     "chg_ytd": 30.58,
-     "value_d": 2421451147,
-     "inst_net_d": 677666080,
-     "fore_net_d": 590084964,
-     "trust_net_d": 81562978
+     "stock_id": "3532",
+     "stock_name": "台勝科",
+     "close": 189.0,
+     "chg_daily": 9.88,
+     "chg_wtd": 10.53,
+     "chg_mtd": -5.74,
+     "chg_qtd": -59.87,
+     "chg_ytd": 98.74,
+     "value_d": 481638650,
+     "inst_net_d": 55782594,
+     "fore_net_d": -14273280,
+     "trust_net_d": 54054000
     },
     {
-     "stock_id": "2308",
-     "stock_name": "台達電",
-     "close": 1035.0,
-     "chg_daily": 6.59,
-     "chg_wtd": 8.38,
-     "chg_mtd": -11.16,
-     "chg_qtd": -45.24,
-     "chg_ytd": 7.48,
-     "value_d": 13020340965,
-     "inst_net_d": 892393560,
-     "fore_net_d": 497344410,
-     "trust_net_d": 356101065
+     "stock_id": "6182",
+     "stock_name": "合晶",
+     "close": 60.8,
+     "chg_daily": 6.67,
+     "chg_wtd": 2.88,
+     "chg_mtd": -11.88,
+     "chg_qtd": -54.29,
+     "chg_ytd": 97.4,
+     "value_d": 656092675,
+     "inst_net_d": 103434115,
+     "fore_net_d": 80266458,
+     "trust_net_d": 80266458
     },
     {
-     "stock_id": "2457",
-     "stock_name": "飛宏",
-     "close": 14.55,
-     "chg_daily": 1.75,
-     "chg_wtd": -0.34,
-     "chg_mtd": -7.32,
-     "chg_qtd": -35.48,
-     "chg_ytd": -48.95,
-     "value_d": 14282492,
-     "inst_net_d": 1862807,
-     "fore_net_d": 1950107,
-     "trust_net_d": 0
+     "stock_id": "6488",
+     "stock_name": "環球晶",
+     "close": 533.0,
+     "chg_daily": 4.1,
+     "chg_wtd": 5.54,
+     "chg_mtd": -5.16,
+     "chg_qtd": -48.5,
+     "chg_ytd": 31.28,
+     "value_d": 4393864163,
+     "inst_net_d": -610267944,
+     "fore_net_d": -710430370,
+     "trust_net_d": -710430370
     },
     {
-     "stock_id": "6282",
-     "stock_name": "康舒",
-     "close": 33.4,
-     "chg_daily": -0.15,
-     "chg_wtd": 2.77,
-     "chg_mtd": 6.03,
-     "chg_qtd": -23.57,
-     "chg_ytd": -21.04,
-     "value_d": 234324482,
-     "inst_net_d": -30783210,
-     "fore_net_d": -38104089,
-     "trust_net_d": 0
+     "stock_id": "5483",
+     "stock_name": "中美晶",
+     "close": 142.0,
+     "chg_daily": -1.39,
+     "chg_wtd": 3.65,
+     "chg_mtd": -4.7,
+     "chg_qtd": -31.57,
+     "chg_ytd": 33.33,
+     "value_d": 1633794858,
+     "inst_net_d": -480499316,
+     "fore_net_d": -470014888,
+     "trust_net_d": -470014888
     }
    ],
    "daily": {
-    "avg_change_pct": 4.49,
-    "median_change_pct": 4.17,
+    "avg_change_pct": 4.82,
+    "median_change_pct": 5.38,
     "up_ratio": 75.0,
-    "trading_value": 15690399086,
-    "trading_volume": 32276518,
-    "inst_net_value": 1541139237,
-    "foreign_net_value": 1051275392,
-    "trust_net_value": 437664043
+    "trading_value": 7165390346,
+    "trading_volume": 33164626,
+    "inst_net_value": -931550551,
+    "foreign_net_value": -1114452080,
+    "trust_net_value": -1046124800
    },
    "wtd": {
-    "avg_change_pct": 4.86,
-    "median_change_pct": 5.57,
-    "up_ratio": 75.0,
-    "trading_value": 68868667043,
-    "trading_volume": 137193783,
-    "inst_net_value": 1863743010,
-    "foreign_net_value": 3813372602,
-    "trust_net_value": -611538435
+    "avg_change_pct": 5.65,
+    "median_change_pct": 4.6,
+    "up_ratio": 100.0,
+    "trading_value": 22868816322,
+    "trading_volume": 119405753,
+    "inst_net_value": -471662982,
+    "foreign_net_value": -988473102,
+    "trust_net_value": -911433678
    },
    "mtd": {
-    "avg_change_pct": -2.76,
-    "median_change_pct": -2.95,
-    "up_ratio": 50.0,
-    "trading_value": 277230576701,
-    "trading_volume": 543541377,
-    "inst_net_value": -3804691954,
-    "foreign_net_value": 2561465539,
-    "trust_net_value": -4733760187
+    "avg_change_pct": -6.87,
+    "median_change_pct": -5.45,
+    "up_ratio": 0.0,
+    "trading_value": 85881520166,
+    "trading_volume": 416752484,
+    "inst_net_value": -1424656382,
+    "foreign_net_value": -423509547,
+    "trust_net_value": -528550644
    },
    "qtd": {
-    "avg_change_pct": -31.97,
-    "median_change_pct": -29.55,
+    "avg_change_pct": -48.56,
+    "median_change_pct": -51.39,
     "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
@@ -1849,9 +2073,9 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": -7.98,
-    "median_change_pct": -6.78,
-    "up_ratio": 50.0,
+    "avg_change_pct": 65.19,
+    "median_change_pct": 65.37,
+    "up_ratio": 100.0,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -1861,8 +2085,22 @@
   },
   {
    "name": "MOSFET",
-   "stock_count": 1,
+   "stock_count": 2,
    "stocks": [
+    {
+     "stock_id": "5425",
+     "stock_name": "台半",
+     "close": 65.5,
+     "chg_daily": 4.8,
+     "chg_wtd": 5.48,
+     "chg_mtd": -6.29,
+     "chg_qtd": -31.77,
+     "chg_ytd": 26.94,
+     "value_d": 103691648,
+     "inst_net_d": 26383793,
+     "fore_net_d": 19902961,
+     "trust_net_d": 19902961
+    },
     {
      "stock_id": "2481",
      "stock_name": "強茂",
@@ -1879,38 +2117,38 @@
     }
    ],
    "daily": {
-    "avg_change_pct": 4.43,
-    "median_change_pct": 4.43,
+    "avg_change_pct": 4.62,
+    "median_change_pct": 4.62,
     "up_ratio": 100.0,
-    "trading_value": 397536915,
-    "trading_volume": 4586203,
-    "inst_net_value": 23478687,
-    "foreign_net_value": 125835530,
-    "trust_net_value": -106384000
+    "trading_value": 501228563,
+    "trading_volume": 6182675,
+    "inst_net_value": 49862480,
+    "foreign_net_value": 145738491,
+    "trust_net_value": -86481039
    },
    "wtd": {
-    "avg_change_pct": 2.47,
-    "median_change_pct": 2.47,
+    "avg_change_pct": 3.97,
+    "median_change_pct": 3.97,
     "up_ratio": 100.0,
-    "trading_value": 1622039200,
-    "trading_volume": 19541366,
-    "inst_net_value": 168622128,
-    "foreign_net_value": 304812222,
-    "trust_net_value": -106384000
+    "trading_value": 2072376273,
+    "trading_volume": 26903073,
+    "inst_net_value": 203547448,
+    "foreign_net_value": 331250576,
+    "trust_net_value": -79945646
    },
    "mtd": {
-    "avg_change_pct": -11.2,
-    "median_change_pct": -11.2,
+    "avg_change_pct": -8.75,
+    "median_change_pct": -8.75,
     "up_ratio": 0.0,
-    "trading_value": 6381953106,
-    "trading_volume": 68149586,
-    "inst_net_value": 278208635,
-    "foreign_net_value": 453325768,
-    "trust_net_value": -106296800
+    "trading_value": 8052773367,
+    "trading_volume": 93096749,
+    "inst_net_value": 382420314,
+    "foreign_net_value": 551565550,
+    "trust_net_value": -8057018
    },
    "qtd": {
-    "avg_change_pct": -49.3,
-    "median_change_pct": -49.3,
+    "avg_change_pct": -40.54,
+    "median_change_pct": -40.54,
     "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
@@ -1919,8 +2157,8 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 8.86,
-    "median_change_pct": 8.86,
+    "avg_change_pct": 17.9,
+    "median_change_pct": 17.9,
     "up_ratio": 100.0,
     "trading_value": null,
     "trading_volume": null,
@@ -2154,100 +2392,114 @@
    }
   },
   {
-   "name": "ASIC",
-   "stock_count": 4,
+   "name": "電源供應器",
+   "stock_count": 5,
    "stocks": [
     {
-     "stock_id": "3443",
-     "stock_name": "創意",
-     "close": 6895.0,
-     "chg_daily": 4.39,
-     "chg_wtd": 16.57,
-     "chg_mtd": 23.24,
-     "chg_qtd": -14.24,
-     "chg_ytd": 224.47,
-     "value_d": 23220731855,
-     "inst_net_d": 651163800,
-     "fore_net_d": -2595608960,
-     "trust_net_d": 3147257225
+     "stock_id": "2301",
+     "stock_name": "光寶科",
+     "close": 213.5,
+     "chg_daily": 9.77,
+     "chg_wtd": 8.65,
+     "chg_mtd": 1.43,
+     "chg_qtd": -23.61,
+     "chg_ytd": 30.58,
+     "value_d": 2421451147,
+     "inst_net_d": 677666080,
+     "fore_net_d": 590084964,
+     "trust_net_d": 81562978
     },
     {
-     "stock_id": "3035",
-     "stock_name": "智原",
-     "close": 192.5,
-     "chg_daily": 4.05,
-     "chg_wtd": 12.9,
-     "chg_mtd": 10.32,
-     "chg_qtd": -8.55,
-     "chg_ytd": 12.9,
-     "value_d": 2608930446,
-     "inst_net_d": 137274638,
-     "fore_net_d": 68559068,
-     "trust_net_d": 5967500
+     "stock_id": "2308",
+     "stock_name": "台達電",
+     "close": 1035.0,
+     "chg_daily": 6.59,
+     "chg_wtd": 8.38,
+     "chg_mtd": -11.16,
+     "chg_qtd": -45.24,
+     "chg_ytd": 7.48,
+     "value_d": 13020340965,
+     "inst_net_d": 892393560,
+     "fore_net_d": 497344410,
+     "trust_net_d": 356101065
     },
     {
-     "stock_id": "2454",
-     "stock_name": "聯發科",
-     "close": 3610.0,
-     "chg_daily": 2.85,
-     "chg_wtd": 3.59,
-     "chg_mtd": -9.64,
-     "chg_qtd": -26.63,
-     "chg_ytd": 152.45,
-     "value_d": 37928677090,
-     "inst_net_d": 3634446920,
-     "fore_net_d": 5595731040,
-     "trust_net_d": -2020520610
+     "stock_id": "3078",
+     "stock_name": "僑威",
+     "close": 34.15,
+     "chg_daily": 2.25,
+     "chg_wtd": 4.75,
+     "chg_mtd": 2.71,
+     "chg_qtd": -26.0,
+     "chg_ytd": -51.07,
+     "value_d": 12041872,
+     "inst_net_d": 4020787,
+     "fore_net_d": 3986944,
+     "trust_net_d": 3986944
     },
     {
-     "stock_id": "3661",
-     "stock_name": "世芯-KY",
-     "close": 4480.0,
-     "chg_daily": -0.33,
-     "chg_wtd": 18.99,
-     "chg_mtd": 13.42,
-     "chg_qtd": 19.79,
-     "chg_ytd": 27.64,
-     "value_d": 34391590830,
-     "inst_net_d": 2443315840,
-     "fore_net_d": 1729728000,
-     "trust_net_d": 635264000
+     "stock_id": "2457",
+     "stock_name": "飛宏",
+     "close": 14.55,
+     "chg_daily": 1.75,
+     "chg_wtd": -0.34,
+     "chg_mtd": -7.32,
+     "chg_qtd": -35.48,
+     "chg_ytd": -48.95,
+     "value_d": 14282492,
+     "inst_net_d": 1862807,
+     "fore_net_d": 1950107,
+     "trust_net_d": 0
+    },
+    {
+     "stock_id": "6282",
+     "stock_name": "康舒",
+     "close": 33.4,
+     "chg_daily": -0.15,
+     "chg_wtd": 2.77,
+     "chg_mtd": 6.03,
+     "chg_qtd": -23.57,
+     "chg_ytd": -21.04,
+     "value_d": 234324482,
+     "inst_net_d": -30783210,
+     "fore_net_d": -38104089,
+     "trust_net_d": 0
     }
    ],
    "daily": {
-    "avg_change_pct": 2.74,
-    "median_change_pct": 3.45,
-    "up_ratio": 75.0,
-    "trading_value": 98149930221,
-    "trading_volume": 34711008,
-    "inst_net_value": 6866201198,
-    "foreign_net_value": 4798409148,
-    "trust_net_value": 1767968115
+    "avg_change_pct": 4.04,
+    "median_change_pct": 2.25,
+    "up_ratio": 80.0,
+    "trading_value": 15702440958,
+    "trading_volume": 32630293,
+    "inst_net_value": 1545160024,
+    "foreign_net_value": 1055262336,
+    "trust_net_value": 441650987
    },
    "wtd": {
-    "avg_change_pct": 13.01,
-    "median_change_pct": 14.74,
-    "up_ratio": 100.0,
-    "trading_value": 325200587858,
-    "trading_volume": 116283327,
-    "inst_net_value": 16631024020,
-    "foreign_net_value": 12386640425,
-    "trust_net_value": 807308260
+    "avg_change_pct": 4.84,
+    "median_change_pct": 4.75,
+    "up_ratio": 80.0,
+    "trading_value": 68910913532,
+    "trading_volume": 138480865,
+    "inst_net_value": 1873352513,
+    "foreign_net_value": 3822104928,
+    "trust_net_value": -602806109
    },
    "mtd": {
-    "avg_change_pct": 9.33,
-    "median_change_pct": 11.87,
-    "up_ratio": 75.0,
-    "trading_value": 1000914966072,
-    "trading_volume": 339521102,
-    "inst_net_value": 23654141033,
-    "foreign_net_value": 9036964610,
-    "trust_net_value": 13598241000
+    "avg_change_pct": -1.66,
+    "median_change_pct": 1.43,
+    "up_ratio": 60.0,
+    "trading_value": 277472987187,
+    "trading_volume": 550917739,
+    "inst_net_value": -3794302329,
+    "foreign_net_value": 2583898742,
+    "trust_net_value": -4711326984
    },
    "qtd": {
-    "avg_change_pct": -7.41,
-    "median_change_pct": -11.4,
-    "up_ratio": 25.0,
+    "avg_change_pct": -30.78,
+    "median_change_pct": -26.0,
+    "up_ratio": 0.0,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -2255,9 +2507,9 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 104.36,
-    "median_change_pct": 90.04,
-    "up_ratio": 100.0,
+    "avg_change_pct": -16.6,
+    "median_change_pct": -21.04,
+    "up_ratio": 40.0,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -2418,9 +2670,135 @@
     "foreign_net_value": null,
     "trust_net_value": null
    }
+  },
+  {
+   "name": "ASIC",
+   "stock_count": 5,
+   "stocks": [
+    {
+     "stock_id": "3443",
+     "stock_name": "創意",
+     "close": 6895.0,
+     "chg_daily": 4.39,
+     "chg_wtd": 16.57,
+     "chg_mtd": 23.24,
+     "chg_qtd": -14.24,
+     "chg_ytd": 224.47,
+     "value_d": 23220731855,
+     "inst_net_d": 651163800,
+     "fore_net_d": -2595608960,
+     "trust_net_d": 3147257225
+    },
+    {
+     "stock_id": "3035",
+     "stock_name": "智原",
+     "close": 192.5,
+     "chg_daily": 4.05,
+     "chg_wtd": 12.9,
+     "chg_mtd": 10.32,
+     "chg_qtd": -8.55,
+     "chg_ytd": 12.9,
+     "value_d": 2608930446,
+     "inst_net_d": 137274638,
+     "fore_net_d": 68559068,
+     "trust_net_d": 5967500
+    },
+    {
+     "stock_id": "2454",
+     "stock_name": "聯發科",
+     "close": 3610.0,
+     "chg_daily": 2.85,
+     "chg_wtd": 3.59,
+     "chg_mtd": -9.64,
+     "chg_qtd": -26.63,
+     "chg_ytd": 152.45,
+     "value_d": 37928677090,
+     "inst_net_d": 3634446920,
+     "fore_net_d": 5595731040,
+     "trust_net_d": -2020520610
+    },
+    {
+     "stock_id": "3661",
+     "stock_name": "世芯-KY",
+     "close": 4480.0,
+     "chg_daily": -0.33,
+     "chg_wtd": 18.99,
+     "chg_mtd": 13.42,
+     "chg_qtd": 19.79,
+     "chg_ytd": 27.64,
+     "value_d": 34391590830,
+     "inst_net_d": 2443315840,
+     "fore_net_d": 1729728000,
+     "trust_net_d": 635264000
+    },
+    {
+     "stock_id": "3529",
+     "stock_name": "力旺",
+     "close": 3210.0,
+     "chg_daily": -8.81,
+     "chg_wtd": 3.72,
+     "chg_mtd": 56.59,
+     "chg_qtd": -2.87,
+     "chg_ytd": 85.55,
+     "value_d": 3013959900,
+     "inst_net_d": -32880030,
+     "fore_net_d": -222122370,
+     "trust_net_d": -222122370
+    }
+   ],
+   "daily": {
+    "avg_change_pct": 0.43,
+    "median_change_pct": 2.85,
+    "up_ratio": 60.0,
+    "trading_value": 101163890121,
+    "trading_volume": 35637809,
+    "inst_net_value": 6833321168,
+    "foreign_net_value": 4576286778,
+    "trust_net_value": 1545845745
+   },
+   "wtd": {
+    "avg_change_pct": 11.15,
+    "median_change_pct": 12.9,
+    "up_ratio": 100.0,
+    "trading_value": 339064519393,
+    "trading_volume": 120479020,
+    "inst_net_value": 19677959230,
+    "foreign_net_value": 14985652235,
+    "trust_net_value": 3406320070
+   },
+   "mtd": {
+    "avg_change_pct": 18.78,
+    "median_change_pct": 13.42,
+    "up_ratio": 80.0,
+    "trading_value": 1053948775132,
+    "trading_volume": 357767129,
+    "inst_net_value": 36632816243,
+    "foreign_net_value": 12914660660,
+    "trust_net_value": 17475937050
+   },
+   "qtd": {
+    "avg_change_pct": -6.5,
+    "median_change_pct": -8.55,
+    "up_ratio": 20.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   },
+   "ytd": {
+    "avg_change_pct": 100.6,
+    "median_change_pct": 85.55,
+    "up_ratio": 100.0,
+    "trading_value": null,
+    "trading_volume": null,
+    "inst_net_value": null,
+    "foreign_net_value": null,
+    "trust_net_value": null
+   }
   }
  ],
- "matched_count": 204,
+ "matched_count": 252,
  "product_types": [
   {
    "name": "ETF",
@@ -2522,8 +2900,36 @@
   },
   {
    "name": "個股",
-   "stock_count": 201,
+   "stock_count": 249,
    "stocks": [
+    {
+     "stock_id": "6274",
+     "stock_name": "台燿",
+     "close": 627.0,
+     "chg_daily": 10.0,
+     "chg_wtd": 5.03,
+     "chg_mtd": -21.63,
+     "chg_qtd": -58.75,
+     "chg_ytd": 26.92,
+     "value_d": 2376751117,
+     "inst_net_d": 164881563,
+     "fore_net_d": 127726797,
+     "trust_net_d": 127726797
+    },
+    {
+     "stock_id": "5274",
+     "stock_name": "信驊",
+     "close": 12825.0,
+     "chg_daily": 9.99,
+     "chg_wtd": 19.58,
+     "chg_mtd": 21.45,
+     "chg_qtd": -31.6,
+     "chg_ytd": 76.65,
+     "value_d": 5107107270,
+     "inst_net_d": 392432175,
+     "fore_net_d": -1138924125,
+     "trust_net_d": -1138924125
+    },
     {
      "stock_id": "3653",
      "stock_name": "健策",
@@ -2565,6 +2971,20 @@
      "inst_net_d": -386184101,
      "fore_net_d": -873051273,
      "trust_net_d": 278616000
+    },
+    {
+     "stock_id": "3105",
+     "stock_name": "穩懋",
+     "close": 585.0,
+     "chg_daily": 9.96,
+     "chg_wtd": 14.93,
+     "chg_mtd": 19.75,
+     "chg_qtd": 7.93,
+     "chg_ytd": 219.67,
+     "value_d": 12867260808,
+     "inst_net_d": -348816195,
+     "fore_net_d": -654300270,
+     "trust_net_d": -654300270
     },
     {
      "stock_id": "2368",
@@ -2621,6 +3041,20 @@
      "inst_net_d": -137739769,
      "fore_net_d": -148102183,
      "trust_net_d": -175800
+    },
+    {
+     "stock_id": "3324",
+     "stock_name": "雙鴻",
+     "close": 863.0,
+     "chg_daily": 9.94,
+     "chg_wtd": 5.76,
+     "chg_mtd": -1.03,
+     "chg_qtd": -43.59,
+     "chg_ytd": -14.55,
+     "value_d": 3917467732,
+     "inst_net_d": 704567008,
+     "fore_net_d": 602010677,
+     "trust_net_d": 602010677
     },
     {
      "stock_id": "3406",
@@ -2749,6 +3183,34 @@
      "trust_net_d": 535217475
     },
     {
+     "stock_id": "3081",
+     "stock_name": "聯亞",
+     "close": 1560.0,
+     "chg_daily": 9.86,
+     "chg_wtd": 2.3,
+     "chg_mtd": 1.96,
+     "chg_qtd": -42.12,
+     "chg_ytd": 154.49,
+     "value_d": 4658615940,
+     "inst_net_d": -750693840,
+     "fore_net_d": -715593840,
+     "trust_net_d": -715593840
+    },
+    {
+     "stock_id": "3374",
+     "stock_name": "精材",
+     "close": 279.0,
+     "chg_daily": 9.84,
+     "chg_wtd": -4.62,
+     "chg_mtd": -23.03,
+     "chg_qtd": -38.61,
+     "chg_ytd": 100.72,
+     "value_d": 1326825863,
+     "inst_net_d": -8528472,
+     "fore_net_d": -43307217,
+     "trust_net_d": -43307217
+    },
+    {
      "stock_id": "2492",
      "stock_name": "華新科",
      "close": 240.5,
@@ -2763,6 +3225,20 @@
      "trust_net_d": -1202500
     },
     {
+     "stock_id": "6188",
+     "stock_name": "廣明",
+     "close": 50.9,
+     "chg_daily": 9.82,
+     "chg_wtd": 9.11,
+     "chg_mtd": 10.53,
+     "chg_qtd": -18.04,
+     "chg_ytd": -52.43,
+     "value_d": 84782619,
+     "inst_net_d": 38942063,
+     "fore_net_d": 39193356,
+     "trust_net_d": 39193356
+    },
+    {
      "stock_id": "1795",
      "stock_name": "美時",
      "close": 168.0,
@@ -2775,6 +3251,20 @@
      "inst_net_d": 485098488,
      "fore_net_d": 353398080,
      "trust_net_d": 138768000
+    },
+    {
+     "stock_id": "6173",
+     "stock_name": "信昌電",
+     "close": 157.0,
+     "chg_daily": 9.79,
+     "chg_wtd": 9.03,
+     "chg_mtd": -0.32,
+     "chg_qtd": -45.58,
+     "chg_ytd": 132.94,
+     "value_d": 958290477,
+     "inst_net_d": -77159534,
+     "fore_net_d": -94652474,
+     "trust_net_d": -94652474
     },
     {
      "stock_id": "2301",
@@ -2833,6 +3323,20 @@
      "trust_net_d": 1286313180
     },
     {
+     "stock_id": "6223",
+     "stock_name": "旺矽",
+     "close": 4160.0,
+     "chg_daily": 9.19,
+     "chg_wtd": 4.52,
+     "chg_mtd": -3.7,
+     "chg_qtd": -18.83,
+     "chg_ytd": 84.89,
+     "value_d": 6056828715,
+     "inst_net_d": -1310470720,
+     "fore_net_d": -697353280,
+     "trust_net_d": -697353280
+    },
+    {
      "stock_id": "4958",
      "stock_name": "臻鼎-KY",
      "close": 309.0,
@@ -2859,6 +3363,20 @@
      "inst_net_d": 365897868,
      "fore_net_d": -6634950,
      "trust_net_d": 286383666
+    },
+    {
+     "stock_id": "8358",
+     "stock_name": "金居",
+     "close": 275.0,
+     "chg_daily": 8.48,
+     "chg_wtd": 5.57,
+     "chg_mtd": -4.18,
+     "chg_qtd": -44.44,
+     "chg_ytd": -0.72,
+     "value_d": 3504484506,
+     "inst_net_d": -148413925,
+     "fore_net_d": -103710475,
+     "trust_net_d": -103710475
     },
     {
      "stock_id": "2355",
@@ -2931,6 +3449,20 @@
      "trust_net_d": 191887500
     },
     {
+     "stock_id": "3260",
+     "stock_name": "威剛",
+     "close": 313.0,
+     "chg_daily": 7.75,
+     "chg_wtd": 22.03,
+     "chg_mtd": 10.99,
+     "chg_qtd": -17.09,
+     "chg_ytd": 11.99,
+     "value_d": 6270609620,
+     "inst_net_d": 1225288580,
+     "fore_net_d": -284064089,
+     "trust_net_d": -284064089
+    },
+    {
      "stock_id": "2345",
      "stock_name": "智邦",
      "close": 1830.0,
@@ -2957,6 +3489,20 @@
      "inst_net_d": 229980312,
      "fore_net_d": 139562571,
      "trust_net_d": 92208000
+    },
+    {
+     "stock_id": "6245",
+     "stock_name": "立端",
+     "close": 128.0,
+     "chg_daily": 7.56,
+     "chg_wtd": 14.8,
+     "chg_mtd": 71.58,
+     "chg_qtd": 45.79,
+     "chg_ytd": 86.86,
+     "value_d": 617326579,
+     "inst_net_d": 110135168,
+     "fore_net_d": 17896576,
+     "trust_net_d": 17896576
     },
     {
      "stock_id": "2455",
@@ -3099,6 +3645,34 @@
      "trust_net_d": -190200000
     },
     {
+     "stock_id": "6182",
+     "stock_name": "合晶",
+     "close": 60.8,
+     "chg_daily": 6.67,
+     "chg_wtd": 2.88,
+     "chg_mtd": -11.88,
+     "chg_qtd": -54.29,
+     "chg_ytd": 97.4,
+     "value_d": 656092675,
+     "inst_net_d": 103434115,
+     "fore_net_d": 80266458,
+     "trust_net_d": 80266458
+    },
+    {
+     "stock_id": "6121",
+     "stock_name": "新普",
+     "close": 304.0,
+     "chg_daily": 6.67,
+     "chg_wtd": 10.14,
+     "chg_mtd": 7.99,
+     "chg_qtd": -19.36,
+     "chg_ytd": -15.32,
+     "value_d": 370935771,
+     "inst_net_d": 117016288,
+     "fore_net_d": -106918928,
+     "trust_net_d": -106918928
+    },
+    {
      "stock_id": "2308",
      "stock_name": "台達電",
      "close": 1035.0,
@@ -3139,6 +3713,34 @@
      "inst_net_d": 67056658,
      "fore_net_d": 52476068,
      "trust_net_d": -753000
+    },
+    {
+     "stock_id": "8086",
+     "stock_name": "宏捷科",
+     "close": 84.1,
+     "chg_daily": 6.32,
+     "chg_wtd": 5.26,
+     "chg_mtd": -7.79,
+     "chg_qtd": -26.55,
+     "chg_ytd": -21.03,
+     "value_d": 182748848,
+     "inst_net_d": 48566488,
+     "fore_net_d": 43797009,
+     "trust_net_d": 43797009
+    },
+    {
+     "stock_id": "3211",
+     "stock_name": "順達",
+     "close": 168.5,
+     "chg_daily": 6.31,
+     "chg_wtd": 0.9,
+     "chg_mtd": -14.68,
+     "chg_qtd": -57.72,
+     "chg_ytd": -50.0,
+     "value_d": 207172375,
+     "inst_net_d": 23666836,
+     "fore_net_d": 23002440,
+     "trust_net_d": 23002440
     },
     {
      "stock_id": "1301",
@@ -3225,6 +3827,20 @@
      "trust_net_d": 60463112
     },
     {
+     "stock_id": "3552",
+     "stock_name": "同致",
+     "close": 29.3,
+     "chg_daily": 5.78,
+     "chg_wtd": 8.52,
+     "chg_mtd": 0.51,
+     "chg_qtd": -33.56,
+     "chg_ytd": -53.86,
+     "value_d": 5594432,
+     "inst_net_d": 1165495,
+     "fore_net_d": 1172000,
+     "trust_net_d": 1172000
+    },
+    {
      "stock_id": "3008",
      "stock_name": "大立光",
      "close": 4280.0,
@@ -3251,6 +3867,20 @@
      "inst_net_d": -511653660,
      "fore_net_d": -376969880,
      "trust_net_d": -194819730
+    },
+    {
+     "stock_id": "5457",
+     "stock_name": "宣德",
+     "close": 25.35,
+     "chg_daily": 5.41,
+     "chg_wtd": -0.2,
+     "chg_mtd": -19.91,
+     "chg_qtd": 4.11,
+     "chg_ytd": -37.87,
+     "value_d": 87271038,
+     "inst_net_d": -11148322,
+     "fore_net_d": -12286384,
+     "trust_net_d": -12286384
     },
     {
      "stock_id": "2609",
@@ -3295,6 +3925,20 @@
      "trust_net_d": 27200000
     },
     {
+     "stock_id": "6147",
+     "stock_name": "頎邦",
+     "close": 136.0,
+     "chg_daily": 5.02,
+     "chg_wtd": 7.09,
+     "chg_mtd": -2.51,
+     "chg_qtd": -35.08,
+     "chg_ytd": 152.32,
+     "value_d": 2544128817,
+     "inst_net_d": -150894992,
+     "fore_net_d": -345262520,
+     "trust_net_d": -345262520
+    },
+    {
      "stock_id": "6414",
      "stock_name": "樺漢",
      "close": 314.5,
@@ -3323,18 +3967,18 @@
      "trust_net_d": -7139500
     },
     {
-     "stock_id": "3006",
-     "stock_name": "晶豪科",
-     "close": 193.5,
-     "chg_daily": 4.88,
-     "chg_wtd": 5.45,
-     "chg_mtd": -4.44,
-     "chg_qtd": -32.34,
-     "chg_ytd": 63.98,
-     "value_d": 1793779749,
-     "inst_net_d": 170360883,
-     "fore_net_d": 192173558,
-     "trust_net_d": 5031000
+     "stock_id": "3691",
+     "stock_name": "碩禾",
+     "close": 117.5,
+     "chg_daily": 4.91,
+     "chg_wtd": 4.44,
+     "chg_mtd": -6.0,
+     "chg_qtd": -1.67,
+     "chg_ytd": 46.33,
+     "value_d": 272569840,
+     "inst_net_d": 4559470,
+     "fore_net_d": -9918880,
+     "trust_net_d": -9918880
     },
     {
      "stock_id": "6239",
@@ -3351,6 +3995,20 @@
      "trust_net_d": -8610363
     },
     {
+     "stock_id": "3006",
+     "stock_name": "晶豪科",
+     "close": 193.5,
+     "chg_daily": 4.88,
+     "chg_wtd": 5.45,
+     "chg_mtd": -4.44,
+     "chg_qtd": -32.34,
+     "chg_ytd": 63.98,
+     "value_d": 1793779749,
+     "inst_net_d": 170360883,
+     "fore_net_d": 192173558,
+     "trust_net_d": 5031000
+    },
+    {
      "stock_id": "6257",
      "stock_name": "矽格",
      "close": 140.5,
@@ -3363,6 +4021,20 @@
      "inst_net_d": -39243055,
      "fore_net_d": -129312126,
      "trust_net_d": 74324500
+    },
+    {
+     "stock_id": "5425",
+     "stock_name": "台半",
+     "close": 65.5,
+     "chg_daily": 4.8,
+     "chg_wtd": 5.48,
+     "chg_mtd": -6.29,
+     "chg_qtd": -31.77,
+     "chg_ytd": 26.94,
+     "value_d": 103691648,
+     "inst_net_d": 26383793,
+     "fore_net_d": 19902961,
+     "trust_net_d": 19902961
     },
     {
      "stock_id": "3036",
@@ -3419,6 +4091,34 @@
      "inst_net_d": 47001961,
      "fore_net_d": 43723319,
      "trust_net_d": -82600
+    },
+    {
+     "stock_id": "4162",
+     "stock_name": "智擎",
+     "close": 55.4,
+     "chg_daily": 4.53,
+     "chg_wtd": 7.16,
+     "chg_mtd": 16.26,
+     "chg_qtd": -0.36,
+     "chg_ytd": -21.31,
+     "value_d": 27864139,
+     "inst_net_d": 9982858,
+     "fore_net_d": 6647391,
+     "trust_net_d": 6647391
+    },
+    {
+     "stock_id": "5347",
+     "stock_name": "世界",
+     "close": 116.5,
+     "chg_daily": 4.48,
+     "chg_wtd": 2.64,
+     "chg_mtd": -9.34,
+     "chg_qtd": -35.64,
+     "chg_ytd": 26.49,
+     "value_d": 629047314,
+     "inst_net_d": 72642177,
+     "fore_net_d": -26615940,
+     "trust_net_d": -26615940
     },
     {
      "stock_id": "3714",
@@ -3547,6 +4247,20 @@
      "trust_net_d": -1166000
     },
     {
+     "stock_id": "3680",
+     "stock_name": "家登",
+     "close": 377.0,
+     "chg_daily": 4.29,
+     "chg_wtd": 5.16,
+     "chg_mtd": 0.8,
+     "chg_qtd": -32.07,
+     "chg_ytd": 5.9,
+     "value_d": 236257406,
+     "inst_net_d": 44573087,
+     "fore_net_d": 43382144,
+     "trust_net_d": 43382144
+    },
+    {
      "stock_id": "2303",
      "stock_name": "聯電",
      "close": 86.1,
@@ -3589,6 +4303,20 @@
      "trust_net_d": 193000000
     },
     {
+     "stock_id": "6488",
+     "stock_name": "環球晶",
+     "close": 533.0,
+     "chg_daily": 4.1,
+     "chg_wtd": 5.54,
+     "chg_mtd": -5.16,
+     "chg_qtd": -48.5,
+     "chg_ytd": 31.28,
+     "value_d": 4393864163,
+     "inst_net_d": -610267944,
+     "fore_net_d": -710430370,
+     "trust_net_d": -710430370
+    },
+    {
      "stock_id": "2882",
      "stock_name": "國泰金",
      "close": 94.5,
@@ -3615,6 +4343,20 @@
      "inst_net_d": 137274638,
      "fore_net_d": 68559068,
      "trust_net_d": 5967500
+    },
+    {
+     "stock_id": "8044",
+     "stock_name": "網家",
+     "close": 19.3,
+     "chg_daily": 4.04,
+     "chg_wtd": -1.03,
+     "chg_mtd": -2.03,
+     "chg_qtd": -20.58,
+     "chg_ytd": -39.5,
+     "value_d": 8422804,
+     "inst_net_d": 324877,
+     "fore_net_d": 347400,
+     "trust_net_d": 347400
     },
     {
      "stock_id": "6669",
@@ -3701,6 +4443,20 @@
      "trust_net_d": -55200
     },
     {
+     "stock_id": "4123",
+     "stock_name": "晟德",
+     "close": 25.5,
+     "chg_daily": 3.66,
+     "chg_wtd": 3.24,
+     "chg_mtd": 1.39,
+     "chg_qtd": -18.4,
+     "chg_ytd": -38.7,
+     "value_d": 30106347,
+     "inst_net_d": 14660128,
+     "fore_net_d": 15363520,
+     "trust_net_d": 15363520
+    },
+    {
      "stock_id": "6770",
      "stock_name": "力積電",
      "close": 49.0,
@@ -3771,6 +4527,20 @@
      "trust_net_d": 1004257540
     },
     {
+     "stock_id": "8069",
+     "stock_name": "元太",
+     "close": 134.5,
+     "chg_daily": 3.46,
+     "chg_wtd": 0.37,
+     "chg_mtd": 4.67,
+     "chg_qtd": -6.6,
+     "chg_ytd": -32.07,
+     "value_d": 811767033,
+     "inst_net_d": 226010572,
+     "fore_net_d": 111044814,
+     "trust_net_d": 111044814
+    },
+    {
      "stock_id": "1590",
      "stock_name": "亞德客-KY",
      "close": 968.0,
@@ -3785,6 +4555,20 @@
      "trust_net_d": -89056000
     },
     {
+     "stock_id": "3152",
+     "stock_name": "璟德",
+     "close": 185.0,
+     "chg_daily": 3.35,
+     "chg_wtd": 5.11,
+     "chg_mtd": -5.37,
+     "chg_qtd": -19.91,
+     "chg_ytd": 25.85,
+     "value_d": 15328838,
+     "inst_net_d": 4331590,
+     "fore_net_d": 4373215,
+     "trust_net_d": 4373215
+    },
+    {
      "stock_id": "2890",
      "stock_name": "永豐金",
      "close": 35.8,
@@ -3797,6 +4581,20 @@
      "inst_net_d": -51720690,
      "fore_net_d": -186912623,
      "trust_net_d": 127464898
+    },
+    {
+     "stock_id": "6510",
+     "stock_name": "精測",
+     "close": 2180.0,
+     "chg_daily": 3.32,
+     "chg_wtd": 2.35,
+     "chg_mtd": -16.31,
+     "chg_qtd": -28.87,
+     "chg_ytd": -4.6,
+     "value_d": 2119825740,
+     "inst_net_d": -157400360,
+     "fore_net_d": -149643920,
+     "trust_net_d": -149643920
     },
     {
      "stock_id": "3673",
@@ -3939,6 +4737,20 @@
      "trust_net_d": 138614628
     },
     {
+     "stock_id": "3293",
+     "stock_name": "鈊象",
+     "close": 819.0,
+     "chg_daily": 2.76,
+     "chg_wtd": 4.33,
+     "chg_mtd": 1.11,
+     "chg_qtd": 3.93,
+     "chg_ytd": 13.59,
+     "value_d": 3145451507,
+     "inst_net_d": -120885219,
+     "fore_net_d": 8596224,
+     "trust_net_d": 8596224
+    },
+    {
      "stock_id": "9958",
      "stock_name": "世紀鋼",
      "close": 60.6,
@@ -4079,6 +4891,20 @@
      "trust_net_d": 30200
     },
     {
+     "stock_id": "6290",
+     "stock_name": "良維",
+     "close": 177.0,
+     "chg_daily": 2.31,
+     "chg_wtd": 9.94,
+     "chg_mtd": 4.73,
+     "chg_qtd": -36.79,
+     "chg_ytd": -1.94,
+     "value_d": 479531755,
+     "inst_net_d": -29469084,
+     "fore_net_d": -43045338,
+     "trust_net_d": -43045338
+    },
+    {
      "stock_id": "2329",
      "stock_name": "華泰",
      "close": 28.85,
@@ -4105,6 +4931,20 @@
      "inst_net_d": 23062037,
      "fore_net_d": -6293498,
      "trust_net_d": 27618600
+    },
+    {
+     "stock_id": "3078",
+     "stock_name": "僑威",
+     "close": 34.15,
+     "chg_daily": 2.25,
+     "chg_wtd": 4.75,
+     "chg_mtd": 2.71,
+     "chg_qtd": -26.0,
+     "chg_ytd": -51.07,
+     "value_d": 12041872,
+     "inst_net_d": 4020787,
+     "fore_net_d": 3986944,
+     "trust_net_d": 3986944
     },
     {
      "stock_id": "2409",
@@ -4373,6 +5213,20 @@
      "trust_net_d": -1749775320
     },
     {
+     "stock_id": "6279",
+     "stock_name": "胡連",
+     "close": 93.5,
+     "chg_daily": 1.63,
+     "chg_wtd": -0.85,
+     "chg_mtd": -2.71,
+     "chg_qtd": -16.89,
+     "chg_ytd": -26.38,
+     "value_d": 13935055,
+     "inst_net_d": 561000,
+     "fore_net_d": 181484,
+     "trust_net_d": 181484
+    },
+    {
      "stock_id": "2606",
      "stock_name": "裕民",
      "close": 65.7,
@@ -4413,6 +5267,20 @@
      "inst_net_d": -75067491,
      "fore_net_d": -221775891,
      "trust_net_d": 131094101
+    },
+    {
+     "stock_id": "5009",
+     "stock_name": "榮剛",
+     "close": 28.35,
+     "chg_daily": 1.43,
+     "chg_wtd": -1.9,
+     "chg_mtd": -0.87,
+     "chg_qtd": -14.35,
+     "chg_ytd": -11.68,
+     "value_d": 27798307,
+     "inst_net_d": 4028422,
+     "fore_net_d": 3708690,
+     "trust_net_d": 3708690
     },
     {
      "stock_id": "3481",
@@ -4541,6 +5409,20 @@
      "trust_net_d": 102778000
     },
     {
+     "stock_id": "5904",
+     "stock_name": "寶雅*",
+     "close": 60.0,
+     "chg_daily": 1.18,
+     "chg_wtd": -11.11,
+     "chg_mtd": -13.29,
+     "chg_qtd": -13.92,
+     "chg_ytd": -86.35,
+     "value_d": 211377398,
+     "inst_net_d": -20832900,
+     "fore_net_d": -20273640,
+     "trust_net_d": -20273640
+    },
+    {
      "stock_id": "6269",
      "stock_name": "台郡",
      "close": 53.6,
@@ -4567,6 +5449,20 @@
      "inst_net_d": 4323505,
      "fore_net_d": -17030377,
      "trust_net_d": 3443675
+    },
+    {
+     "stock_id": "4128",
+     "stock_name": "中天",
+     "close": 13.6,
+     "chg_daily": 1.12,
+     "chg_wtd": 11.02,
+     "chg_mtd": 16.74,
+     "chg_qtd": -11.4,
+     "chg_ytd": -26.49,
+     "value_d": 34471014,
+     "inst_net_d": -199349,
+     "fore_net_d": -169905,
+     "trust_net_d": -169905
     },
     {
      "stock_id": "5871",
@@ -4639,6 +5535,34 @@
      "trust_net_d": 0
     },
     {
+     "stock_id": "8436",
+     "stock_name": "大江",
+     "close": 91.5,
+     "chg_daily": 0.77,
+     "chg_wtd": 0.0,
+     "chg_mtd": 2.35,
+     "chg_qtd": -14.08,
+     "chg_ytd": -17.19,
+     "value_d": 19462898,
+     "inst_net_d": 12355428,
+     "fore_net_d": 12444000,
+     "trust_net_d": 12444000
+    },
+    {
+     "stock_id": "1565",
+     "stock_name": "精華",
+     "close": 79.8,
+     "chg_daily": 0.76,
+     "chg_wtd": -1.24,
+     "chg_mtd": -3.04,
+     "chg_qtd": -17.31,
+     "chg_ytd": -31.21,
+     "value_d": 5205564,
+     "inst_net_d": -159600,
+     "fore_net_d": -159600,
+     "trust_net_d": -159600
+    },
+    {
      "stock_id": "2392",
      "stock_name": "正崴",
      "close": 27.2,
@@ -4681,6 +5605,20 @@
      "trust_net_d": 62438600
     },
     {
+     "stock_id": "3264",
+     "stock_name": "欣銓",
+     "close": 153.5,
+     "chg_daily": 0.66,
+     "chg_wtd": 3.02,
+     "chg_mtd": -6.4,
+     "chg_qtd": -36.96,
+     "chg_ytd": 23.29,
+     "value_d": 2359519794,
+     "inst_net_d": -885850035,
+     "fore_net_d": -814437230,
+     "trust_net_d": -814437230
+    },
+    {
      "stock_id": "1101",
      "stock_name": "台泥",
      "close": 23.15,
@@ -4707,6 +5645,20 @@
      "inst_net_d": -11520647,
      "fore_net_d": -9464872,
      "trust_net_d": 0
+    },
+    {
+     "stock_id": "3227",
+     "stock_name": "原相",
+     "close": 189.5,
+     "chg_daily": 0.53,
+     "chg_wtd": 4.12,
+     "chg_mtd": 0.8,
+     "chg_qtd": 2.43,
+     "chg_ytd": -6.42,
+     "value_d": 201771771,
+     "inst_net_d": -55599300,
+     "fore_net_d": -81380964,
+     "trust_net_d": -81380964
     },
     {
      "stock_id": "2548",
@@ -4791,6 +5743,20 @@
      "inst_net_d": -26362380,
      "fore_net_d": -116305520,
      "trust_net_d": 110400800
+    },
+    {
+     "stock_id": "6547",
+     "stock_name": "高端疫苗",
+     "close": 38.45,
+     "chg_daily": 0.39,
+     "chg_wtd": -2.53,
+     "chg_mtd": -7.35,
+     "chg_qtd": -38.38,
+     "chg_ytd": 1.85,
+     "value_d": 41703545,
+     "inst_net_d": -10340166,
+     "fore_net_d": -10647766,
+     "trust_net_d": -10647766
     },
     {
      "stock_id": "6757",
@@ -4933,18 +5899,18 @@
      "trust_net_d": 0
     },
     {
-     "stock_id": "1907",
-     "stock_name": "永豐餘",
-     "close": 23.9,
+     "stock_id": "8299",
+     "stock_name": "群聯",
+     "close": 1560.0,
      "chg_daily": 0.0,
-     "chg_wtd": -1.04,
-     "chg_mtd": -4.21,
-     "chg_qtd": -15.85,
-     "chg_ytd": -8.6,
-     "value_d": 15202461,
-     "inst_net_d": -10983293,
-     "fore_net_d": -10314093,
-     "trust_net_d": 0
+     "chg_wtd": 1.3,
+     "chg_mtd": -10.09,
+     "chg_qtd": -27.44,
+     "chg_ytd": 7.59,
+     "value_d": 7921694860,
+     "inst_net_d": -380661840,
+     "fore_net_d": -1005331080,
+     "trust_net_d": -1005331080
     },
     {
      "stock_id": "2891",
@@ -4959,6 +5925,20 @@
      "inst_net_d": -2169120790,
      "fore_net_d": 679587691,
      "trust_net_d": -2952041438
+    },
+    {
+     "stock_id": "1907",
+     "stock_name": "永豐餘",
+     "close": 23.9,
+     "chg_daily": 0.0,
+     "chg_wtd": -1.04,
+     "chg_mtd": -4.21,
+     "chg_qtd": -15.85,
+     "chg_ytd": -8.6,
+     "value_d": 15202461,
+     "inst_net_d": -10983293,
+     "fore_net_d": -10314093,
+     "trust_net_d": 0
     },
     {
      "stock_id": "1718",
@@ -5087,6 +6067,20 @@
      "trust_net_d": 0
     },
     {
+     "stock_id": "3718",
+     "stock_name": "中光電投控",
+     "close": 44.1,
+     "chg_daily": -0.45,
+     "chg_wtd": 8.62,
+     "chg_mtd": 5.0,
+     "chg_qtd": -32.67,
+     "chg_ytd": null,
+     "value_d": 113957945,
+     "inst_net_d": -8591650,
+     "fore_net_d": -9277449,
+     "trust_net_d": -9277449
+    },
+    {
      "stock_id": "2542",
      "stock_name": "興富發",
      "close": 37.6,
@@ -5127,6 +6121,20 @@
      "inst_net_d": -2681265,
      "fore_net_d": -2193987,
      "trust_net_d": 0
+    },
+    {
+     "stock_id": "4743",
+     "stock_name": "合一",
+     "close": 45.4,
+     "chg_daily": -0.55,
+     "chg_wtd": 11.0,
+     "chg_mtd": 17.92,
+     "chg_qtd": -3.71,
+     "chg_ytd": -18.35,
+     "value_d": 209002176,
+     "inst_net_d": 7997210,
+     "fore_net_d": 6360676,
+     "trust_net_d": 6360676
     },
     {
      "stock_id": "2892",
@@ -5255,6 +6263,20 @@
      "trust_net_d": -378841242
     },
     {
+     "stock_id": "5483",
+     "stock_name": "中美晶",
+     "close": 142.0,
+     "chg_daily": -1.39,
+     "chg_wtd": 3.65,
+     "chg_mtd": -4.7,
+     "chg_qtd": -31.57,
+     "chg_ytd": 33.33,
+     "value_d": 1633794858,
+     "inst_net_d": -480499316,
+     "fore_net_d": -470014888,
+     "trust_net_d": -470014888
+    },
+    {
      "stock_id": "5880",
      "stock_name": "合庫金",
      "close": 24.45,
@@ -5325,6 +6347,20 @@
      "trust_net_d": -413263715
     },
     {
+     "stock_id": "8932",
+     "stock_name": "智通*",
+     "close": 32.7,
+     "chg_daily": -2.97,
+     "chg_wtd": -24.31,
+     "chg_mtd": -38.42,
+     "chg_qtd": -64.69,
+     "chg_ytd": -80.48,
+     "value_d": 983237197,
+     "inst_net_d": 272829965,
+     "fore_net_d": 305447528,
+     "trust_net_d": 305447528
+    },
+    {
      "stock_id": "2474",
      "stock_name": "可成",
      "close": 200.0,
@@ -5337,42 +6373,56 @@
      "inst_net_d": -55960000,
      "fore_net_d": -12449400,
      "trust_net_d": -39000000
+    },
+    {
+     "stock_id": "3529",
+     "stock_name": "力旺",
+     "close": 3210.0,
+     "chg_daily": -8.81,
+     "chg_wtd": 3.72,
+     "chg_mtd": 56.59,
+     "chg_qtd": -2.87,
+     "chg_ytd": 85.55,
+     "value_d": 3013959900,
+     "inst_net_d": -32880030,
+     "fore_net_d": -222122370,
+     "trust_net_d": -222122370
     }
    ],
    "daily": {
-    "avg_change_pct": 3.47,
-    "median_change_pct": 2.77,
-    "up_ratio": 85.6,
-    "trading_value": 580935152411,
-    "trading_volume": 2747008019,
-    "inst_net_value": 9113567948,
-    "foreign_net_value": -14390301613,
-    "trust_net_value": 19000695803
+    "avg_change_pct": 3.61,
+    "median_change_pct": 3.05,
+    "up_ratio": 85.9,
+    "trading_value": 661812110301,
+    "trading_volume": 2986027336,
+    "inst_net_value": 7149162298,
+    "foreign_net_value": -20683292251,
+    "trust_net_value": 12707705165
    },
    "wtd": {
-    "avg_change_pct": 3.56,
-    "median_change_pct": 2.32,
-    "up_ratio": 69.7,
-    "trading_value": 2145241157633,
-    "trading_volume": 11124911970,
-    "inst_net_value": 41999660146,
-    "foreign_net_value": 4802909377,
-    "trust_net_value": -1878891410
+    "avg_change_pct": 3.7,
+    "median_change_pct": 2.88,
+    "up_ratio": 71.5,
+    "trading_value": 2471994894949,
+    "trading_volume": 12060720048,
+    "inst_net_value": 52402894317,
+    "foreign_net_value": 9836012585,
+    "trust_net_value": 3154211798
    },
    "mtd": {
-    "avg_change_pct": -3.14,
-    "median_change_pct": -4.17,
-    "up_ratio": 27.9,
-    "trading_value": 7252704804096,
-    "trading_volume": 34763236550,
-    "inst_net_value": -31026907153,
-    "foreign_net_value": -83566801894,
-    "trust_net_value": 17760188446
+    "avg_change_pct": -2.42,
+    "median_change_pct": -3.82,
+    "up_ratio": 30.9,
+    "trading_value": 8454429919428,
+    "trading_volume": 37860439966,
+    "inst_net_value": -3080135354,
+    "foreign_net_value": -70875708483,
+    "trust_net_value": 30451281857
    },
    "qtd": {
-    "avg_change_pct": -19.06,
-    "median_change_pct": -19.18,
-    "up_ratio": 9.0,
+    "avg_change_pct": -20.02,
+    "median_change_pct": -19.51,
+    "up_ratio": 9.2,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
@@ -5380,9 +6430,9 @@
     "trust_net_value": null
    },
    "ytd": {
-    "avg_change_pct": 22.75,
-    "median_change_pct": 7.48,
-    "up_ratio": 58.2,
+    "avg_change_pct": 21.4,
+    "median_change_pct": 6.9,
+    "up_ratio": 56.5,
     "trading_value": null,
     "trading_volume": null,
     "inst_net_value": null,
